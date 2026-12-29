@@ -1,0 +1,85 @@
+{
+    "name": "Thailand",
+    "title": "Experience Thailand – A Land of Tropical Beaches, Exotic Temples & Vibrant Nightlife",
+    "excerpt": "Escape to Thailand's paradise – where golden temples, crystal-clear beaches, and street food adventures await you.",
+    "content": "Thailand, the jewel of Southeast Asia, is a mesmerizing blend of natural beauty, cultural heritage, and urban excitement. With FCTRIPS - First Choice Trips, explore Bangkok’s royal palaces, shop at floating markets, and discover the spiritual calm of ancient temples. Dive into the turquoise waters of Phuket and Krabi, unwind on the white-sand beaches of Koh Samui, and experience the world-famous nightlife in Pattaya. Enjoy authentic Thai cuisine, from spicy curries to sizzling street food, and relax with traditional Thai massages. Whether you're traveling solo, as a couple, or with family, FCTRIPS curates unforgettable Thailand holidays packed with joy, safety, and seamless planning.",
+    "featuredImage": "/images/thailand/thailand-1.jpg",
+    "images": [
+        "/images/thailand/thailand-2.jpg",
+        "/images/thailand/thailand-3.jpg",
+        "/images/thailand/thailand-4.jpg"
+    ],
+    "currency": "THB",
+    "weather": "Tropical climate; hot and humid year-round with distinct wet and dry seasons",
+    "bestTimeToVisit": "November to March for pleasant weather and ideal beach conditions",
+    "localLanguages": [
+        "Thai",
+        "English"
+    ],
+    "localCuisine": [
+        "Pad Thai (stir-fried noodles)",
+        "Tom Yum Goong (spicy shrimp soup)",
+        "Green Curry",
+        "Sticky Rice with Mango"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Phuket",
+            "description": "Thailand’s largest island known for its beautiful beaches, water activities, and vibrant nightlife."
+        },
+        {
+            "name": "Bangkok",
+            "description": "A dynamic capital filled with ornate temples, floating markets, skyscrapers, and world-class shopping."
+        },
+        {
+            "name": "Krabi",
+            "description": "Famous for its dramatic limestone cliffs, clear waters, and secluded beaches like Railay and Ao Nang."
+        },
+        {
+            "name": "Chiang Mai",
+            "description": "A serene city in Northern Thailand, known for its ancient temples, mountainous scenery, and lantern festivals."
+        },
+        {
+            "name": "Pattaya",
+            "description": "A coastal resort city popular for its nightlife, beaches, water sports, and cultural shows."
+        }
+    ],
+    "timeDifference": "Thailand is 1 hour and 30 minutes ahead of IST (GMT+7)",
+    "location": {
+        "country": "Thailand",
+        "region": "Southeast Asia",
+        "city": "Bangkok",
+        "coordinates": [
+            100.5018,
+            13.7563
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Thailand",
+        "list": [
+            "Lightweight and breathable clothing",
+            "Sunscreen and insect repellent",
+            "Power adapter (Type A/B/C plugs)",
+            "Travel insurance documents",
+            "Passport with at least 6 months validity"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a visa for Thailand?",
+                    "ans": "Indian passport holders can get a Visa on Arrival in Thailand for up to 15 days. Ensure your passport has at least 6 months validity."
+                },
+                {
+                    "ques": "Is Thailand suitable for family trips?",
+                    "ans": "Yes, Thailand offers a perfect blend of relaxation, adventure, and cultural experiences for families. FCTRIPS offers kid-friendly itineraries and stays."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Thailand Tour Packages 2025 – Explore Bangkok, Phuket, Pattaya & Krabi",
+    "seoDescription": "Plan your Thailand trip with FCTRIPS - First Choice Trips. Affordable tour packages to Bangkok, Phuket, Krabi & more. Perfect for couples, families & honeymooners from India."
+}

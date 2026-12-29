@@ -1,0 +1,86 @@
+{
+    "name": "Japan",
+    "title": "Discover Japan – A Land of Timeless Traditions, Cherry Blossoms & Cutting-Edge Innovation",
+    "excerpt": "Experience the magic of Japan – where ancient temples meet neon-lit cities and serene gardens.",
+    "content": "Japan is a captivating destination that harmonizes its imperial heritage with futuristic marvels. With FCTRIPS – First Choice Trips, embark on a journey through Tokyo’s skyscrapers, Kyoto’s ancient shrines, and the snow-capped beauty of Mount Fuji. Witness the spellbinding cherry blossom season or explore serene Zen gardens, samurai castles, and tea ceremonies. Ride the iconic Shinkansen bullet train, indulge in authentic sushi and ramen, and shop in style from traditional markets to high-tech hubs like Akihabara. Whether it’s a family adventure, a romantic getaway, or a solo cultural dive, FCTRIPS curates seamless Japan experiences you'll cherish forever.",
+    "featuredImage": "/images/japan/japan-1.jpg",
+    "images": [
+        "/images/japan/japan-2.jpg",
+        "/images/japan/japan-3.jpg",
+        "/images/japan/japan-4.jpg"
+    ],
+    "currency": "JPY",
+    "weather": "Four seasons; spring and autumn are ideal for travel and sightseeing",
+    "bestTimeToVisit": "March to May and October to November for cherry blossoms and mild weather",
+    "localLanguages": [
+        "Japanese",
+        "English (basic proficiency in major cities)"
+    ],
+    "localCuisine": [
+        "Sushi and Sashimi",
+        "Ramen",
+        "Tempura",
+        "Okonomiyaki",
+        "Matcha Desserts"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Tokyo",
+            "description": "A futuristic metropolis with a mix of ancient temples, anime culture, and top-notch shopping."
+        },
+        {
+            "name": "Kyoto",
+            "description": "Home to historic shrines, geisha districts, and traditional tea houses amid scenic beauty."
+        },
+        {
+            "name": "Mount Fuji",
+            "description": "Japan’s iconic volcanic mountain, perfect for hiking, photography, and cultural inspiration."
+        },
+        {
+            "name": "Osaka",
+            "description": "Known for its street food, vibrant nightlife, and historic Osaka Castle."
+        },
+        {
+            "name": "Hiroshima",
+            "description": "A city of peace and resilience, with memorial parks and historical museums."
+        }
+    ],
+    "timeDifference": "Japan is 3 hours and 30 minutes ahead of IST (GMT+9)",
+    "location": {
+        "country": "Japan",
+        "region": "East Asia",
+        "city": "Tokyo",
+        "coordinates": [
+            139.6917,
+            35.6895
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Japan",
+        "list": [
+            "Comfortable walking shoes",
+            "Pocket Wi-Fi or SIM card",
+            "Travel adapter (Type A/B plugs)",
+            "JR Rail Pass (for intercity travel)",
+            "Basic Japanese phrases guide"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a visa for Japan?",
+                    "ans": "Indian citizens require a tourist visa before traveling to Japan. Apply at the Japanese Embassy or VFS center."
+                },
+                {
+                    "ques": "Is Japan family-friendly?",
+                    "ans": "Yes, Japan is extremely safe and welcoming for families, offering clean facilities and fun attractions for kids."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Japan Tour Packages 2025 – Explore Tokyo, Kyoto, Mount Fuji",
+    "seoDescription": "Book your dream Japan holiday with FCTRIPS - First Choice Trips. Affordable tour packages to Tokyo, Kyoto, Mount Fuji & more. Ideal for families, couples & solo travelers from India."
+}

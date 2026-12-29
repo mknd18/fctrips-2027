@@ -1,0 +1,87 @@
+{
+    "name": "Bali",
+    "title": "Discover Bali – Island of Gods, Pristine Beaches & Cultural Wonders",
+    "excerpt": "Experience Bali's enchanting beauty – where serene temples, lush rice terraces, and beachside bliss await your soul.",
+    "content": "Bali, Indonesia’s most beloved island, is a dream destination where spiritual heritage meets tropical elegance. With FCTRIPS - First Choice Trips, explore the mystical temples of Uluwatu and Tanah Lot, immerse in the artistic charm of Ubud, and unwind on the sun-kissed shores of Seminyak and Nusa Dua. Discover vibrant coral reefs while snorkeling in Amed or go surfing in Canggu’s crystal waves. Treat your senses to authentic Balinese cuisine and world-class spas. From romantic honeymoons to rejuvenating retreats and family adventures, FCTRIPS crafts Bali holidays with seamless planning, unforgettable experiences, and personal care.",
+    "featuredImage": "/images/bali/bali-1.jpg",
+    "images": [
+        "/images/bali/bali-2.jpg",
+        "/images/bali/bali-3.jpg",
+        "/images/bali/bali-4.jpg"
+    ],
+    "currency": "IDR",
+    "weather": "Tropical, warm and humid year-round with dry (Apr-Oct) and wet (Nov-Mar) seasons",
+    "bestTimeToVisit": "April to October for sunny days, ideal for beach activities and outdoor exploration",
+    "localLanguages": [
+        "Balinese",
+        "Indonesian",
+        "English"
+    ],
+    "localCuisine": [
+        "Nasi Goreng (fried rice)",
+        "Satay (grilled meat skewers)",
+        "Babi Guling (roast pork)",
+        "Lawar (traditional salad)",
+        "Mie Goreng (fried noodles)"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Ubud",
+            "description": "The cultural heart of Bali, known for its lush rice paddies, art galleries, yoga retreats, and the Sacred Monkey Forest."
+        },
+        {
+            "name": "Seminyak",
+            "description": "A stylish beach resort area offering upscale dining, boutique shopping, and vibrant nightlife."
+        },
+        {
+            "name": "Uluwatu Temple",
+            "description": "A stunning clifftop sea temple offering dramatic ocean views and traditional Kecak fire dance performances."
+        },
+        {
+            "name": "Tanah Lot",
+            "description": "One of Bali’s most iconic temples, perched on a rock formation and surrounded by crashing waves."
+        },
+        {
+            "name": "Nusa Penida",
+            "description": "A breathtaking island near Bali, famous for its rugged cliffs, crystal-clear waters, and photogenic spots like Kelingking Beach."
+        }
+    ],
+    "timeDifference": "Bali is 2 hours and 30 minutes ahead of IST (GMT+8)",
+    "location": {
+        "country": "Indonesia",
+        "region": "Southeast Asia",
+        "city": "Denpasar",
+        "coordinates": [
+            115.2126,
+            -8.6500
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Bali",
+        "list": [
+            "Light cotton clothing and beachwear",
+            "Sunscreen, sunglasses, and flip-flops",
+            "International power adapter (Type C/F plugs)",
+            "Travel insurance and health documents",
+            "Passport with at least 6 months validity"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a visa for Bali (Indonesia)?",
+                    "ans": "Indian passport holders can get a Visa on Arrival in Bali for up to 30 days. Ensure your passport is valid for at least 6 months from the date of entry."
+                },
+                {
+                    "ques": "Is Bali a good destination for honeymooners?",
+                    "ans": "Absolutely! Bali is one of the top honeymoon destinations globally, offering romantic resorts, private villas, and sunset beach dinners. FCTRIPS offers customizable honeymoon packages."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Bali Tour Packages 2025 – Explore Ubud, Seminyak, Uluwatu & More",
+    "seoDescription": "Book your dream Bali vacation with FCTRIPS - First Choice Trips. Exclusive packages to Ubud, Seminyak, Nusa Penida & more. Perfect for couples, families & honeymooners from India."
+}

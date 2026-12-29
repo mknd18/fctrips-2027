@@ -1,0 +1,81 @@
+{
+    "name": "China",
+    "title": "Discover China – The Hub of Trade Fairs, Business Opportunities & Timeless Heritage",
+    "excerpt": "Visit China with FCTRIPS – where global trade meets ancient wonders, modern cities, and rich culture.",
+    "content": "China, the world’s second-largest economy, is a global hotspot for trade fairs, exhibitions, and business networking. With FCTRIPS - First Choice Trips, explore opportunities at the Canton Fair in Guangzhou or the China International Import Expo in Shanghai. Beyond business, marvel at the Great Wall, Forbidden City, and the Terracotta Army. Wander through ancient water towns, shop in mega-malls, and enjoy fast bullet train travel between thriving cities like Beijing, Shanghai, and Shenzhen. From high-tech innovation to age-old traditions, China offers unmatched experiences for entrepreneurs, professionals, and travelers alike. FCTRIPS ensures seamless China tours with visa support, interpreter services, and efficient planning.",
+    "featuredImage": "/images/tradefairs/canton-fair.jpg",
+    "currency": "CNY",
+    "weather": "Varies by region; generally temperate with hot summers and cold winters",
+    "bestTimeToVisit": "April to June and September to November for mild weather and trade fair season",
+    "localLanguages": [
+        "Mandarin Chinese",
+        "English (limited, mostly in business districts)"
+    ],
+    "localCuisine": [
+        "Peking Duck",
+        "Dumplings (Jiaozi)",
+        "Hot Pot",
+        "Kung Pao Chicken",
+        "Dim Sum"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Canton Fair (Guangzhou)",
+            "description": "China’s largest and oldest trade fair, held twice a year attracting global buyers and sellers."
+        },
+        {
+            "name": "Great Wall of China",
+            "description": "A world wonder spanning thousands of miles, ideal for hiking and cultural exploration."
+        },
+        {
+            "name": "Shanghai",
+            "description": "China’s financial capital with a futuristic skyline, business hubs, and historical districts."
+        },
+        {
+            "name": "Beijing",
+            "description": "Home to iconic sites like the Forbidden City and Temple of Heaven, blending tradition and modernity."
+        },
+        {
+            "name": "Shenzhen",
+            "description": "A global tech hub and startup magnet known for innovation, shopping, and business parks."
+        }
+    ],
+    "timeDifference": "China is 2 hours and 30 minutes ahead of IST (GMT+8)",
+    "location": {
+        "country": "China",
+        "region": "East Asia",
+        "city": "Beijing",
+        "coordinates": [
+            116.4074,
+            39.9042
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for China",
+        "list": [
+            "Business cards (preferably bilingual)",
+            "Formal attire for trade events",
+            "Universal adapter and portable Wi-Fi",
+            "Passport and printed visa documents",
+            "Offline translation and navigation apps"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indians need a visa for China?",
+                    "ans": "Yes, Indian citizens require a pre-approved visa for China. FCTRIPS assists with documentation and appointments."
+                },
+                {
+                    "ques": "Is China safe and suitable for business travel?",
+                    "ans": "Yes, China is well-equipped for global business with world-class infrastructure, interpreters, and secure environments."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "China Business Tours & Trade Fair Packages – Explore Canton Fair, Beijing & Shanghai",
+    "seoDescription": "Book China trade fair & business tour packages with FCTRIPS. Visit Canton Fair, explore Beijing & Shanghai. Tailored for Indian entrepreneurs."
+}

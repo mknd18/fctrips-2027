@@ -1,0 +1,46 @@
+{
+    "succcess": true,
+    "statusCode": 200,
+    "message": "Category fetched",
+    "data": {
+        "result": [
+            {
+                "_id": "683943c817c60e5fe53d9324",
+                "name": "Tradefair Blog",
+                "title": "Welcome to the Tradefair Blog",
+                "slug": "tradefair-blog",
+                "description": "Explore top international trade fairs, industry insights, and business opportunities to grow your brand globally.",
+                "type": "post",
+                "featuredImage": "/images/category/tradefair-category.jpg",
+                "seoTitle": "Welcome to the Tradefair Blog",
+                "seoDescription": "Discover global trade opportunities, market insights, and top industry events.",
+                "createdAt": "2025-05-30T05:36:08.255Z",
+                "updatedAt": "2025-05-30T05:36:08.255Z"
+            },
+            {
+                "_id": "6839438cf339bff8f7fc79a0",
+                "name": "Destination Blog",
+                "title": "Explore Our Destination Blog",
+                "slug": "destination-blog",
+                "description": "Uncover breathtaking destinations, hidden gems, and expert travel guides to plan your perfect getaway.",
+                "type": "post",
+                "featuredImage": "/images/category/destination-category.jpg",
+                "seoTitle": "Explore Our Destination Blog",
+                "seoDescription": "Discover the best travel destinations, hidden gems, and expert guides to make your journey unforgettable.",
+                "createdAt": "2025-05-30T05:35:08.731Z",
+                "updatedAt": "2025-05-30T05:35:08.731Z"
+            }
+        ],
+        "pagination": {
+            "total": 2,
+            "page": 1,
+            "limit": 10,
+            "totalPages": 1
+        }
+    },
+    "request": {
+        "ip": "::1",
+        "method": "GET",
+        "url": "/api/v1/category"
+    }
+}

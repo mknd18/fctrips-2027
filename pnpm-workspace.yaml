@@ -1,0 +1,13 @@
+packages:
+  - "apps/*"
+
+# Packages allowed to run their own install script
+allowBuilds:
+  "@scarf/scarf": false # Usage tracking that comes with swagger-ui-dist. Not needed
+  bcrypt: true
+  msgpackr-extract: true
+  sharp: true
+  unrs-resolver: true
+
+minimumReleaseAgeExclude:
+  - nodemailer@11.1.0

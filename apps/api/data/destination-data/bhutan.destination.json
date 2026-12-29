@@ -1,0 +1,85 @@
+{
+    "name": "Bhutan",
+    "title": "Discover the Last Shangri-La – Bhutan's Monasteries, Mountains & Happiness",
+    "excerpt": "Uncover Bhutan’s spiritual charm, pristine nature, and timeless traditions with FCTRIPS.",
+    "content": "Bhutan, the Land of the Thunder Dragon, is a mystical Himalayan kingdom where Gross National Happiness is valued more than GDP. With FCTRIPS - First Choice Trips, embark on a soul-nourishing journey through Bhutan’s majestic dzongs, serene valleys, and vibrant festivals. Wander the sacred halls of Paro Taktsang (Tiger’s Nest Monastery), admire the intricate architecture of Punakha Dzong, and feel the spiritual energy of Buddhist prayer flags fluttering against the backdrop of snow-capped peaks. Our curated Bhutan tour packages blend cultural immersion with scenic beauty, ideal for families, couples, and spiritual seekers. Whether you wish to meditate in tranquil monasteries or hike across highland trails, FCTRIPS ensures an enriching and authentic Bhutanese experience.",
+    "featuredImage": "/images/destinations/bhutan.jpg",
+    "images": [
+        "/images/destinations/bhutan-1.jpg",
+        "/images/destinations/bhutan-2.jpg",
+        "/images/destinations/bhutan-3.jpg"
+    ],
+    "currency": "BTN",
+    "weather": "Cool and temperate with pleasant summers and chilly winters",
+    "bestTimeToVisit": "March to May and September to November for clear skies and festival experiences",
+    "localLanguages": [
+        "Dzongkha",
+        "English",
+        "Hindi"
+    ],
+    "localCuisine": [
+        "Ema Datshi (spicy chili and cheese stew)",
+        "Phaksha Paa (pork with red chilies)",
+        "Red rice"
+    ],
+    "timeDifference": "Bhutan is 30 minutes ahead of Indian Standard Time (IST)",
+    "location": {
+        "country": "Bhutan",
+        "region": "Himalayas",
+        "city": "Thimphu",
+        "coordinates": [
+            27.4728,
+            89.6390
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Bhutan",
+        "list": [
+            "Warm clothes and rain jacket",
+            "Modest clothing for temple visits",
+            "Comfortable hiking shoes",
+            "Sunscreen and moisturizers",
+            "Passport and visa (if required for your nationality)"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Visa and Travel Info",
+            "list": [
+                {
+                    "ques": "Do Indian citizens need a visa for Bhutan?",
+                    "ans": "No visa is required for Indian citizens, but an entry permit is mandatory and issued at the border or airport."
+                },
+                {
+                    "ques": "Is Bhutan suitable for first-time international travelers?",
+                    "ans": "Absolutely. Bhutan is clean, safe, and culturally welcoming—ideal for those looking to experience something different and peaceful."
+                }
+            ]
+        }
+    ],
+    "popularAttractions": [
+        {
+            "name": "Tiger’s Nest Monastery",
+            "description": "Perched on a cliff 3,000 meters above the valley, this sacred site in Paro is Bhutan’s most iconic landmark."
+        },
+        {
+            "name": "Punakha Dzong",
+            "description": "Known as the 'Palace of Great Happiness,' it is one of the most beautiful and historically significant dzongs in Bhutan."
+        },
+        {
+            "name": "Dochula Pass",
+            "description": "This mountain pass offers panoramic views of the Himalayas and is dotted with 108 chortens (stupas)."
+        },
+        {
+            "name": "Buddha Dordenma",
+            "description": "A massive golden Buddha statue overlooking Thimphu valley, symbolizing peace and prosperity."
+        },
+        {
+            "name": "Thimphu Weekend Market",
+            "description": "Experience Bhutanese life through local crafts, spices, and textiles at this vibrant and authentic market."
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Bhutan Tour Packages 2025 – Explore Paro, Thimphu & Punakha",
+    "seoDescription": "Book Bhutan tours with FCTRIPS - First Choice Trips. Visit Paro Taktsang, Punakha Dzong & Dochula Pass. Ideal for families, couples & nature lovers. Customized Bhutan packages for Indian travelers."
+}

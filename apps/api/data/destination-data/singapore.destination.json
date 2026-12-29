@@ -1,0 +1,88 @@
+{
+    "name": "Singapore",
+    "title": "Experience Singapore – A Fusion of Futuristic Skylines, Green Spaces & Cultural Charm",
+    "excerpt": "Plan your dream trip to Singapore with FCTRIPS – where cutting-edge meets culture and every moment is magical.",
+    "content": "Singapore is a world-class destination where modern marvels meet rich heritage. With FCTRIPS - First Choice Trips, explore the futuristic Gardens by the Bay, take in panoramic city views from Marina Bay Sands, and immerse yourself in the vibrant cultures of Little India, Chinatown, and Kampong Glam. Enjoy thrilling rides at Universal Studios, relax on Sentosa Island’s beaches, and shop tax-free on Orchard Road. The Lion City is a paradise for food lovers – from Michelin-starred hawker stalls to luxury dining. Safe, clean, and efficient, Singapore is ideal for families, couples, and solo travelers. FCTRIPS ensures smooth Singapore holidays with guided tours, hotel bookings, and itinerary planning.",
+    "featuredImage": "/images/singapore/singapore-1.jpg",
+    "images": [
+        "/images/singapore/singapore-2.jpg",
+        "/images/singapore/singapore-3.jpg",
+        "/images/singapore/singapore-4.jpg"
+    ],
+    "currency": "SGD",
+    "weather": "Hot and humid all year; expect short, frequent tropical showers",
+    "bestTimeToVisit": "February to April for dry weather and cultural festivals like Chinese New Year",
+    "localLanguages": [
+        "English",
+        "Mandarin",
+        "Malay",
+        "Tamil"
+    ],
+    "localCuisine": [
+        "Hainanese Chicken Rice",
+        "Chilli Crab",
+        "Laksa",
+        "Satay",
+        "Kaya Toast"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Gardens by the Bay",
+            "description": "Futuristic gardens with giant Supertrees and the world’s largest glass greenhouse – Cloud Forest."
+        },
+        {
+            "name": "Marina Bay Sands",
+            "description": "Iconic hotel with an infinity pool and SkyPark offering panoramic views of the city skyline."
+        },
+        {
+            "name": "Sentosa Island",
+            "description": "Singapore’s premier resort destination with beaches, theme parks, and adventure activities."
+        },
+        {
+            "name": "Universal Studios Singapore",
+            "description": "A family-favorite theme park with thrilling rides, shows, and movie-themed attractions."
+        },
+        {
+            "name": "Orchard Road",
+            "description": "A shopper’s paradise filled with luxury malls, designer boutiques, and local brands."
+        }
+    ],
+    "timeDifference": "Singapore is 2 hours and 30 minutes ahead of IST (GMT+8)",
+    "location": {
+        "country": "Singapore",
+        "region": "Southeast Asia",
+        "city": "Singapore",
+        "coordinates": [
+            103.8198,
+            1.3521
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Singapore",
+        "list": [
+            "Light clothing for humid weather",
+            "Universal travel adapter",
+            "Sunscreen and reusable water bottle",
+            "Valid passport and printed bookings",
+            "EZ-Link or Singapore Tourist Pass"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indian travelers need a visa for Singapore?",
+                    "ans": "Yes, Indian citizens need a tourist visa for Singapore. FCTRIPS helps with the visa process and document guidance."
+                },
+                {
+                    "ques": "Is Singapore good for family vacations?",
+                    "ans": "Absolutely! Singapore is one of the safest and most family-friendly destinations, packed with attractions for all ages."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Singapore Tour Packages 2025 – Sentosa, Marina Bay, Universal Studios & More",
+    "seoDescription": "Explore Singapore with FCTRIPS. Visit Gardens by the Bay, Marina Bay Sands & Sentosa. Best packages for families, couples & groups from India."
+}

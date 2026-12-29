@@ -1,0 +1,87 @@
+{
+    "name": "Sri Lanka",
+    "title": "Discover Sri Lanka – A Land of Serene Beaches, Ancient Temples & Wild Adventures",
+    "excerpt": "Experience Sri Lanka’s tropical charm – from golden beaches to lush tea gardens and timeless heritage.",
+    "content": "Sri Lanka, the pearl of the Indian Ocean, offers a perfect blend of scenic beauty, rich history, and cultural warmth. With FCTRIPS - First Choice Trips, wander through the ancient cities of Anuradhapura and Polonnaruwa, explore the sacred Temple of the Tooth in Kandy, and enjoy panoramic views from the iconic Sigiriya Rock Fortress. Unwind on the sun-kissed beaches of Bentota, surf in Arugam Bay, or take a scenic train ride through the misty hills of Ella. Indulge in aromatic Sri Lankan cuisine and spot elephants and leopards in national parks like Yala and Udawalawe. Whether it’s a romantic escape, a family vacation, or a spiritual retreat, FCTRIPS ensures a seamless, soulful Sri Lanka holiday.",
+    "featuredImage": "/images/sri-lanka/sri-lanka-1.jpg",
+    "images": [
+        "/images/sri-lanka/sri-lanka-2.jpg",
+        "/images/sri-lanka/sri-lanka-3.jpg",
+        "/images/sri-lanka/sri-lanka-4.jpg"
+    ],
+    "currency": "LKR",
+    "weather": "Tropical climate with distinct dry and wet seasons across regions",
+    "bestTimeToVisit": "December to March for the west and south coasts; April to September for the east coast",
+    "localLanguages": [
+        "Sinhala",
+        "Tamil",
+        "English"
+    ],
+    "localCuisine": [
+        "Rice and Curry",
+        "Hoppers (Appa)",
+        "Kottu Roti",
+        "Pol Sambol",
+        "Lamprais"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Sigiriya",
+            "description": "An ancient rock fortress and UNESCO site offering breathtaking views and historic frescoes."
+        },
+        {
+            "name": "Kandy",
+            "description": "A sacred city known for the Temple of the Tooth and vibrant cultural performances."
+        },
+        {
+            "name": "Ella",
+            "description": "A picturesque hill town with tea plantations, waterfalls, and the famous Nine Arches Bridge."
+        },
+        {
+            "name": "Yala National Park",
+            "description": "A wildlife sanctuary renowned for leopard sightings, elephants, and diverse birdlife."
+        },
+        {
+            "name": "Galle",
+            "description": "A charming coastal city featuring Dutch colonial architecture and a historic fort."
+        }
+    ],
+    "timeDifference": "Sri Lanka is 30 minutes ahead of IST (GMT+5:30)",
+    "location": {
+        "country": "Sri Lanka",
+        "region": "South Asia",
+        "city": "Colombo",
+        "coordinates": [
+            79.8612,
+            6.9271
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Sri Lanka",
+        "list": [
+            "Light cotton clothes for warm weather",
+            "Rain jacket or umbrella (monsoon season)",
+            "Mosquito repellent and sunscreen",
+            "Power adapter (Type D/G plugs)",
+            "Valid passport and visa documents"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a visa for Sri Lanka?",
+                    "ans": "Yes, Indian travelers need an Electronic Travel Authorization (ETA) prior to arrival."
+                },
+                {
+                    "ques": "Is Sri Lanka safe for family travel?",
+                    "ans": "Absolutely. It’s a family-friendly destination with warm hospitality and diverse attractions."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Sri Lanka Tour Packages 2025 – Explore Sigiriya, Kandy, Ella & Galle",
+    "seoDescription": "Book your Sri Lanka trip with FCTRIPS - First Choice Trips. Budget-friendly tour packages to Kandy, Ella, Galle & more. Ideal for families, couples, and solo travelers from India."
+}

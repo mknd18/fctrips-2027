@@ -1,0 +1,85 @@
+{
+    "name": "Ladakh",
+    "title": "Explore Ladakh – The Land of High Passes, Monasteries & Majestic Landscapes",
+    "excerpt": "Embark on a soul-stirring journey through Ladakh’s dramatic mountains, ancient monasteries, and sparkling lakes.",
+    "content": "Ladakh, often called 'The Land of High Passes', is a dream destination nestled in the Indian Himalayas. With FCTRIPS - First Choice Trips, experience the unparalleled charm of this mystical region through curated adventures. Explore the serene Pangong Lake, marvel at the magnetic hills, and drive through the world’s highest motorable road – Khardung La Pass. Witness the spiritual serenity of Thiksey and Hemis monasteries, immerse yourself in the vibrant Ladakhi culture, and be captivated by the desert landscapes of Nubra Valley. Whether you seek adventure, tranquility, or cultural discovery, FCTRIPS ensures your Ladakh journey is seamless, safe, and truly unforgettable.",
+    "featuredImage": "/images/ladakh/ladakh-5.jpg",
+    "images": [
+        "/images/ladakh/ladakh-1.jpg",
+        "/images/ladakh/ladakh-2.jpg",
+        "/images/ladakh/ladakh-3.jpg"
+    ],
+    "currency": "INR",
+    "weather": "Cold desert climate with warm days and chilly nights; snowy in winter months",
+    "bestTimeToVisit": "May to September for clear skies, accessible roads, and ideal weather",
+    "localLanguages": [
+        "Ladakhi",
+        "Hindi",
+        "English"
+    ],
+    "localCuisine": [
+        "Thukpa (noodle soup)",
+        "Momos (dumplings)",
+        "Butter Tea (traditional drink)"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Pangong Lake",
+            "description": "Famous for its surreal blue waters that stretch across India and China, it's one of Ladakh’s most iconic and photogenic spots."
+        },
+        {
+            "name": "Khardung La Pass",
+            "description": "Drive through one of the highest motorable roads in the world and soak in unmatched mountain views."
+        },
+        {
+            "name": "Nubra Valley",
+            "description": "Home to white sand dunes and double-humped camels, this high-altitude desert is a must-see wonder."
+        },
+        {
+            "name": "Hemis Monastery",
+            "description": "Ladakh’s largest and wealthiest monastery, known for its annual festival and vibrant Buddhist culture."
+        },
+        {
+            "name": "Magnetic Hill",
+            "description": "A gravity-defying optical illusion where vehicles seem to move uphill against gravity."
+        }
+    ],
+    "timeDifference": "Ladakh follows Indian Standard Time (IST)",
+    "location": {
+        "country": "India",
+        "region": "Ladakh",
+        "city": "Leh",
+        "coordinates": [
+            34.1526,
+            77.5771
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Ladakh",
+        "list": [
+            "Warm jackets and thermal layers",
+            "Sunscreen and lip balm with SPF",
+            "Sunglasses and cap",
+            "Personal medicines and altitude sickness tablets",
+            "Valid ID and travel permits (for certain areas)"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a permit for Ladakh?",
+                    "ans": "Yes, Indian nationals need an Inner Line Permit for areas like Nubra, Pangong, and Tso Moriri. Foreign nationals need Protected Area Permits."
+                },
+                {
+                    "ques": "Is Ladakh safe for solo travelers?",
+                    "ans": "Absolutely. Ladakh is safe and peaceful, with friendly locals. FCTRIPS provides guided support for solo and group travelers alike."
+                }
+            ]
+        }
+    ],
+    "destinationType": "india",
+    "seoTitle": "Ladakh Tour Packages 2025 – Explore Leh, Nubra Valley & Pangong Lake",
+    "seoDescription": "Discover Ladakh with FCTRIPS - First Choice Trips. Scenic drives to Pangong Lake, Khardung La, Nubra Valley & ancient monasteries. Custom travel packages from Delhi & across India."
+}

@@ -1,0 +1,145 @@
+{
+    "title": "Explore Georgia in 6 Days – Tbilisi, Kazbegi & Batumi Tour Package",
+    "excerpt": "Embark on a soul-stirring journey to Georgia – the Land Where Europe Meets Asia with Romingo Travel Experiences.",
+    "content": "Discover the captivating charm of Georgia on this 5-night, 6-day tour covering Tbilisi, Kazbegi, and Batumi. Wander through Tbilisi’s historic old town, experience the majestic Caucasus Mountains, explore ancient UNESCO-listed cities, and relax on the picturesque Black Sea coast. This all-in-one journey blends adventure, culture, and natural beauty for an unforgettable experience.",
+    "durationNights": 5,
+    "featuredImage": "/images/packages/georgia-5n6d.jpg",
+    "images": [
+        "/images/packages/georgia-5n6d-2.jpg",
+        "/images/packages/georgia-5n6d-3.jpg",
+        "/images/packages/georgia-5n6d-4.jpg"
+    ],
+    "itinerary": [
+        {
+            "day": "Day 1",
+            "title": "Welcome to Georgia – Discover the Soul of Tbilisi",
+            "description": "Step into the heartbeat of Georgia as you arrive at Tbilisi International Airport. Be greeted by our friendly English-speaking driver and enjoy a private transfer to your hotel. After check-in and freshening up, set out on a guided city tour that unveils Tbilisi’s rich culture, vibrant streets, and ancient soul. Meander through cobbled alleys, marvel at architectural gems, and feel the city’s energy as the sun sets.",
+            "stay": "Hotel Brim, Tbilisi",
+            "meals": "None (Optional Dinner Add-on)",
+            "highlights": [
+                "Private Airport Pickup",
+                "Guided Tbilisi City Tour",
+                "Leisurely Evening in the Capital"
+            ]
+        },
+        {
+            "day": "Day 2",
+            "title": "Into the Mountains – Ananuri, Gudauri & the Majestic Kazbegi",
+            "description": "Awaken to a delicious breakfast before heading towards the majestic Caucasus Mountains. Visit the Ananuri Fortress, overlooking the sparkling Jinvali Reservoir. Capture breathtaking panoramas at the Gudauri Friendship Monument. Then switch to a 4x4 Jeep and ascend to Gergeti Trinity Church, nestled against Mount Kazbek — a view you’ll never forget. This unforgettable mountain journey ends with your return to Tbilisi.",
+            "stay": "Hotel Brim, Tbilisi",
+            "meals": "Breakfast",
+            "highlights": [
+                "Scenic Mountain Drive",
+                "Ananuri Fortress & Jinvali Lake",
+                "Gudauri Viewpoint (Friendship Monument)",
+                "4x4 Adventure to Gergeti Trinity Church"
+            ]
+        },
+        {
+            "day": "Day 3",
+            "title": "Wonders Below – Prometheus Cave & Transfer to Batumi",
+            "description": "After breakfast, bid farewell to Tbilisi and journey westward to Prometheus Cave, a natural marvel adorned with mystical rock formations and subterranean beauty. Explore Georgia’s underground world before heading to the vibrant coastal city of Batumi, nestled on the shores of the Black Sea. Check in and relax for an enchanting evening by the sea.",
+            "stay": "New Wave Hotel, Batumi",
+            "meals": "Breakfast",
+            "highlights": [
+                "Prometheus Cave Exploration",
+                "Scenic Transfer to Batumi",
+                "Coastal Arrival & Hotel Check-in"
+            ]
+        },
+        {
+            "day": "Day 4",
+            "title": "Coastal Charms – Batumi City Wonders & Botanical Bliss",
+            "description": "Begin the day with a seaside breakfast before exploring Batumi’s architectural fusion of modern art and historic elegance. Visit the symbolic Ali & Nino Statue, stroll the lively Batumi Boulevard, and uncover hidden gems in Piazza Square. Take a thrilling cable car ride for panoramic city views and unwind amid the lush beauty of the Batumi Botanical Garden.",
+            "stay": "New Wave Hotel, Batumi",
+            "meals": "Breakfast",
+            "highlights": [
+                "Batumi Boulevard & Piazza Square",
+                "Ali & Nino Love Statue",
+                "Aerial Views via Cable Car",
+                "Batumi Botanical Garden Walk"
+            ]
+        },
+        {
+            "day": "Day 5",
+            "title": "Canyons & Culture – Martvili Canyon & Spiritual Mtskheta",
+            "description": "After breakfast, embark on a scenic road trip to the enchanting Martvili Canyon, where turquoise waters and dramatic cliffs create a fairytale setting. Optionally enjoy a boat ride through the canyon. On your way back, explore Mtskheta, Georgia’s spiritual capital and UNESCO World Heritage Site, before returning to Tbilisi for the night.",
+            "stay": "Hotel Brim, Tbilisi",
+            "meals": "Breakfast",
+            "highlights": [
+                "Martvili Canyon (Optional Boat Ride)",
+                "UNESCO Site: Mtskheta",
+                "Return to Tbilisi"
+            ]
+        },
+        {
+            "day": "Day 6",
+            "title": "Farewell Georgia – Until We Meet Again",
+            "description": "Enjoy a relaxing breakfast, take in the last views of Tbilisi, and check out. You’ll be transferred to the airport with cherished memories of Georgia’s mountains, caves, coastlines, and culture.",
+            "meals": "Breakfast",
+            "highlights": [
+                "Private Airport Drop-off",
+                "Last-minute Shopping or Leisure Time in Tbilisi"
+            ]
+        }
+    ],
+    "inclusions": [
+        "Accommodation on double sharing basis",
+        "Daily Breakfast at the hotel",
+        "Private Vehicle with English-speaking driver",
+        "All Airport Transfers (Arrival + Departure)",
+        "Tbilisi & Batumi Cable Car Rides",
+        "4x4 Jeep Ride for Kazbegi"
+    ],
+    "exclusions": [
+        "International Flights",
+        "Visa & travel insurance (Approx. ₹4000 per person)",
+        "Any kind of Sightseeing or entry tickets apart from those specifically mentioned in the inclusions.",
+        "TCS @ 5% or as per the govt. rules (claimable in income tax return)",
+        "Anything that is not mentioned in the Inclusions.",
+        "Personal expenses (tips, calls, laundry, etc.)"
+    ],
+    "packageCategory": {
+        "name": "leisure",
+        "grouping": "individual"
+    },
+    "stay": [
+        {
+            "name": "Hotel Brim",
+            "rating": 4,
+            "description": "3-star hotel in Tbilisi city center",
+            "address": "Tbilisi City Center",
+            "images": [
+                "/images/hotels/brim.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "New Wave Hotel",
+            "rating": 4,
+            "description": "Beachfront hotel in Batumi",
+            "address": "Batumi Beachfront",
+            "images": [
+                "/images/hotels/newwave.jpg"
+            ],
+            "roomType": "Double"
+        }
+    ],
+    "price": {
+        "listPrice": 51000,
+        "currency": "INR",
+        "priceNote": "Starting price per person on double sharing basis",
+        "discountedPrice": 49400
+    },
+    "label": "trending",
+    "template": "default",
+    "destination": "683981fa0faa307b51a4d27d",
+    "tags": [
+        "6839454e17c60e5fe53d935f",
+        "6839454917c60e5fe53d935b",
+        "6839452b17c60e5fe53d9353"
+    ],
+    "seoTitle": "Georgia 6-Day Tour – Tbilisi, Kazbegi & Batumi | FCTRIPS",
+    "seoDescription": "Explore Tbilisi, Kazbegi & Batumi in 6 days with FCTRIPS. Private transfers, hotels & guided tours from ₹49,400*.",
+    "status": "published"
+}

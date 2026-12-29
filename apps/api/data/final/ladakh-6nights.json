@@ -1,0 +1,173 @@
+{
+    "title": "Leh Ladakh Adventure – Turtuk, Nubra & Pangong Expedition",
+    "excerpt": "Embark on a 7-day Himalayan odyssey to Leh Ladakh, exploring the remote village of Turtuk, camping at Pangong Lake, and conquering the world’s highest motorable passes with Romingo Travel.",
+    "content": "Discover the untouched beauty of Ladakh on this 6-night, 7-day adventure covering Leh, Nubra Valley, Turtuk (India’s last frontier), and Pangong Lake. Traverse Khardung La Pass (18,390 ft), interact with Balti villagers in Turtuk, and witness the ever-changing hues of Pangong Lake. This itinerary blends cultural immersion, high-altitude thrills, and surreal landscapes for an unforgettable journey.",
+    "durationNights": 6,
+    "featuredImage": "/images/ladakh/ladakh-3.jpg",
+    "images": [
+        "/images/ladakh/ladakh-1.jpg",
+        "/images/ladakh/ladakh-2.jpg",
+        "/images/ladakh/ladakh-4.jpg"
+    ],
+    "itinerary": [
+        {
+            "day": "Day 1",
+            "title": "Arrival in Leh – Acclimatize to the Himalayas",
+            "description": "Land at Leh Airport with panoramic views of K2 and Nanga Parbat. Transfer to your hotel for mandatory rest. In the evening, visit the peace-inducing Shanti Stupa and explore Leh’s vibrant markets. Sip on butter tea and soak in the mountain vibes.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Dinner",
+            "highlights": [
+                "Airport Pickup with Himalayan Views",
+                "Acclimatization Rest",
+                "Shanti Stupa Sunset Visit",
+                "Leh Market Exploration"
+            ]
+        },
+        {
+            "day": "Day 2",
+            "title": "Leh Sightseeing – Hall of Fame & Magnetic Hill",
+            "description": "Explore Leh’s highlights: Pay homage at the Hall of Fame (Indian Army museum), visit Gurudwara Pathar Sahib, and experience the gravity-defying Magnetic Hill. Witness the Indus-Zanskar confluence and explore the historic Leh Palace.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Hall of Fame Museum",
+                "Gurudwara Pathar Sahib",
+                "Magnetic Hill Phenomenon",
+                "Indus-Zanskar Confluence",
+                "Leh Palace Visit"
+            ]
+        },
+        {
+            "day": "Day 3",
+            "title": "Leh to Nubra via Khardung La Pass",
+            "description": "Conquer Khardung La (world’s highest motorable pass) en route to Nubra Valley. Marvel at the Karakoram ranges and Hunder’s sand dunes. Opt for a Bactrian camel safari (extra cost) or ATV rides. Overnight in Nubra under a starry desert sky.",
+            "stay": "Orchid Camps / Lashang, Nubra",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Khardung La Pass (18,390 ft)",
+                "Scenic Drive through Karakorams",
+                "Hunder Sand Dunes",
+                "Optional Bactrian Camel Safari"
+            ]
+        },
+        {
+            "day": "Day 4",
+            "title": "Nubra to Turtuk – India’s Last Frontier",
+            "description": "Journey to Turtuk, a hidden Balti village near the Pakistan border. Interact with locals, explore apricot orchards, and learn about Balti culture—only opened to tourists in 2010. Return to Nubra with stories of this remote paradise.",
+            "stay": "Orchid Camps / Lashang, Nubra",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Turtuk Village Exploration",
+                "Balti Cultural Interaction",
+                "Shyok River Valley Views",
+                "Apricot Orchards Visit"
+            ]
+        },
+        {
+            "day": "Day 5",
+            "title": "Nubra to Pangong Lake via Diskit Monastery",
+            "description": "Drive to Pangong Lake via Diskit Monastery (home to a 32m Maitreya Buddha). Navigate thrilling dirt roads and river crossings. Arrive at the turquoise lake and camp beside its shimmering waters.",
+            "stay": "Lake View / Pangong Eco Resort",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Diskit Monastery Visit",
+                "Adventure-Filled Off-Road Drive",
+                "Pangong Lake Sunset Views",
+                "Lakeside Camping"
+            ]
+        },
+        {
+            "day": "Day 6",
+            "title": "Pangong to Leh via Chang La & Thiksey",
+            "description": "Wake up to Himalayan reflections on Pangong. Return to Leh via Chang La Pass (17,590 ft), stopping at Thiksey Monastery and Rancho School (3 Idiots fame). Farewell dinner in Leh.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Pangong Lake Morning Walk",
+                "Chang La Pass Crossing",
+                "Thiksey Monastery",
+                "Rancho School Visit"
+            ]
+        },
+        {
+            "day": "Day 7",
+            "title": "Departure – Fly Back with Himalayan Memories",
+            "description": "Transfer to Leh Airport with memories of snow peaks, turquoise lakes, and Balti hospitality. Optional: Extend your trip with Tso Moriri or Zanskar Valley.",
+            "meals": "Breakfast",
+            "highlights": [
+                "Private Airport Transfer",
+                "Last-minute Souvenir Shopping"
+            ]
+        }
+    ],
+    "inclusions": [
+        "6 Nights Accommodation (Leh Hotels + Nubra/Pangong Camps)",
+        "Daily Breakfast & Dinner (12 Meals Total)",
+        "Private Non-AC Vehicle (Scorpio/Innova)",
+        "All Transfers & Sightseeing as per Itinerary",
+        "Inner Line Permits for Restricted Areas",
+        "Meet & Greet at Leh Airport",
+        "Medical Kit & Oxygen Checkpoints"
+    ],
+    "exclusions": [
+        "Flights to/from Leh (Can be arranged separately)",
+        "GST @5%",
+        "Adventure Activities (Camel Safari, ATV Rides)",
+        "Monument Entry Fees",
+        "Lunch & Beverages",
+        "Travel Insurance",
+        "Heater Charges at Hotels/Camps"
+    ],
+    "packageCategory": {
+        "name": "leisure",
+        "grouping": "individual"
+    },
+    "stay": [
+        {
+            "name": "Hill Top / Nature Land",
+            "rating": 3,
+            "description": "Comfortable stay with mountain views in Leh",
+            "address": "Leh City, Ladakh",
+            "images": [
+                "/images/hotels/hilltop-leh.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "Orchid Camps / Lashang",
+            "rating": 3,
+            "description": "Swiss tents with basic amenities in Nubra Valley",
+            "address": "Hunder, Nubra Valley",
+            "images": [
+                "/images/hotels/orchid-camps.jpg"
+            ],
+            "roomType": "Tented"
+        },
+        {
+            "name": "Lake View / Pangong Eco Resort",
+            "rating": 3,
+            "description": "Lakeside camps with Pangong Lake views",
+            "address": "Spangmik, Pangong Lake",
+            "images": [
+                "/images/hotels/pangong-camp.jpg"
+            ],
+            "roomType": "Tented"
+        }
+    ],
+    "price": {
+        "listPrice": 42000,
+        "currency": "INR",
+        "priceNote": "Starting price per person (Double Sharing)",
+        "discountedPrice": 39500
+    },
+    "label": "trending",
+    "template": "default",
+    "destination": "683af2bd3f5ab6af1b36c73e",
+    "tags": [
+        "6839453a17c60e5fe53d9357",
+        "683de2df832e1a016c238f1c"
+    ],
+    "seoTitle": "Leh Ladakh Expedition 6 Nights – Nubra, Turtuk & Pangong Lake",
+    "seoDescription": "Join FCTRIPS for a 7-day Leh Ladakh adventure. Discover Turtuk village, ride through Khardung La, explore Nubra Valley, and camp beside Pangong Lake.",
+    "status": "published"
+}

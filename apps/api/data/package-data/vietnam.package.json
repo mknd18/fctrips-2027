@@ -1,0 +1,184 @@
+{
+  "title": "Vibrant Vietnam with FCTRIPS – 7 Nights of Culture, Coast & Cuisine",
+  "excerpt": "Experience Vietnam’s rich culture, iconic landscapes, and cuisine with FCTRIPS on this 7-night tour covering Hanoi, Halong Bay, Da Nang, Hoi An, and Ho Chi Minh City.",
+  "content": "Uncover the magic of Vietnam with FCTRIPS on a 7-night, 8-day immersive tour across the country’s most iconic destinations. Stroll through Hanoi’s Old Quarter, cruise the emerald waters of Halong Bay, relax on Da Nang’s beaches, wander through lantern-lit Hoi An, and relive history in Ho Chi Minh City and the Cu Chi Tunnels. With handpicked 4-star stays, domestic flights, guided excursions, and cultural activities, this is the ultimate Vietnam adventure—ideal for families, friends, and culture lovers alike.",
+  "durationNights": 7,
+  "featuredImage": "/images/vietnam/vietnam-1.jpg",
+  "images": [
+    "/images/vietnam/vietnam-2.jpg",
+    "/images/vietnam/vietnam-3.jpg",
+    "/images/vietnam/vietnam-4.jpg"
+  ],
+  "itinerary": [
+    {
+      "day": "Day 1",
+      "title": "Arrival in Hanoi – City Tour",
+      "description": "Arrive in Hanoi and explore the city's top attractions, including the Ho Chi Minh Mausoleum, Train Street, and the serene Tran Quoc Pagoda.",
+      "stay": "La Casa Hotel, Hanoi",
+      "meals": "None",
+      "highlights": [
+        "Train Street Photo Stop",
+        "Ho Chi Minh Mausoleum",
+        "One-Pillar Pagoda",
+        "Tran Quoc Pagoda Sunset"
+      ]
+    },
+    {
+      "day": "Day 2",
+      "title": "Halong Bay Cruise & Kayaking",
+      "description": "Sail through Halong Bay’s emerald waters on a 6-hour cruise, with activities including kayaking, cave exploration, and a delicious seafood lunch on board.",
+      "stay": "La Casa Hotel, Hanoi",
+      "meals": "Breakfast + Lunch",
+      "highlights": [
+        "Halong Bay Cruise",
+        "Limestone Cave Exploration",
+        "Kayaking Adventure",
+        "Seafood Lunch on Board"
+      ]
+    },
+    {
+      "day": "Day 3",
+      "title": "Fly to Da Nang – Beach Leisure",
+      "description": "Fly to Da Nang, check into a beachfront hotel, and unwind at the stunning My Khe Beach or explore the vibrant local markets.",
+      "stay": "Grand Sunrise Boutique, Da Nang",
+      "meals": "Breakfast",
+      "highlights": [
+        "Scenic Flight to Da Nang",
+        "My Khe Beach Relaxation",
+        "Evening at Leisure"
+      ]
+    },
+    {
+      "day": "Day 4",
+      "title": "Marble Mountains & Hoi An Lantern Ride",
+      "description": "Visit the Marble Mountains for stunning views and hidden caves, then experience a magical lantern boat ride through Hoi An’s Ancient Town.",
+      "stay": "Grand Sunrise Boutique, Da Nang",
+      "meals": "Breakfast",
+      "highlights": [
+        "Marble Mountains Exploration",
+        "Hoi An Lantern Boat Ride",
+        "Basket Boat Tour",
+        "Hoi An Ancient Town Shopping"
+      ]
+    },
+    {
+      "day": "Day 5",
+      "title": "Ba Na Hills & Golden Bridge",
+      "description": "Take a cable car ride to Ba Na Hills and walk the iconic Golden Bridge held by giant stone hands. Explore the French Village and enjoy the Fantasy Park.",
+      "stay": "Grand Sunrise Boutique, Da Nang",
+      "meals": "Breakfast",
+      "highlights": [
+        "Golden Bridge Photo Opportunity",
+        "Ba Na Hills Cable Car",
+        "Fantasy Park Adventures"
+      ]
+    },
+    {
+      "day": "Day 6",
+      "title": "Fly to Ho Chi Minh – Free Evening",
+      "description": "Arrive in Ho Chi Minh City, and spend the evening exploring the vibrant Ben Thanh Market and Bui Vien Street.",
+      "stay": "Ramana Saigon, Ho Chi Minh",
+      "meals": "Breakfast",
+      "highlights": [
+        "Flight to Ho Chi Minh",
+        "Ben Thanh Market Visit",
+        "Bui Vien Street Nightlife"
+      ]
+    },
+    {
+      "day": "Day 7",
+      "title": "Cu Chi Tunnels & City Tour",
+      "description": "Discover the underground Cu Chi Tunnels, a symbol of Vietnam's wartime history. Return to Ho Chi Minh City for free exploration.",
+      "stay": "Ramana Saigon, Ho Chi Minh",
+      "meals": "Breakfast",
+      "highlights": [
+        "Cu Chi Tunnels Exploration",
+        "Vietnam War History",
+        "Saigon Free Time"
+      ]
+    },
+    {
+      "day": "Day 8",
+      "title": "Departure – Farewell Vietnam",
+      "description": "Transfer to the airport and reflect on your unforgettable Vietnamese journey with FCTRIPS.",
+      "meals": "Breakfast",
+      "highlights": [
+        "Airport Transfer",
+        "Last-minute Shopping"
+      ]
+    }
+  ],
+  "inclusions": [
+    "7 Nights in 4-Star Hotels (Twin/Double Sharing)",
+    "7 Breakfasts + 1 Lunch (Halong Bay)",
+    "Domestic Flights: Hanoi → Da Nang → Ho Chi Minh",
+    "Halong Bay Cruise with Kayaking",
+    "Hoi An Lantern Boat & Basket Boat Tour",
+    "Ba Na Hills Full-Day Tour (Golden Bridge, Cable Car)",
+    "Cu Chi Tunnels Guided Tour",
+    "All Entrance Fees & Sightseeing as per Itinerary",
+    "AC Vehicle Transfers",
+    "Vietnam E-Visa (Single Entry)"
+  ],
+  "exclusions": [
+    "International Flights",
+    "TCS @ 5% or as per the govt. rules (claimable in income tax return)",
+    "Optional Activities & Meals Not Mentioned",
+    "Airport Pickup/Drop (Due to Group Arrival Variability)",
+    "Anything that is not mentioned in the Inclusions.",
+    "Personal expenses (tips, calls, laundry, etc.)"
+  ],
+  "packageCategory": {
+    "name": "leisure",
+    "grouping": "individual"
+  },
+  "stay": [
+    {
+      "name": "La Casa Hotel",
+      "rating": 4,
+      "description": "4-star hotel in Hanoi city center",
+      "address": "Hanoi, Vietnam",
+      "images": [
+        "/images/hotels/la-casa-hanoi.jpg"
+      ],
+      "roomType": "Double"
+    },
+    {
+      "name": "Grand Sunrise Boutique",
+      "rating": 4,
+      "description": "Beachfront hotel in Da Nang",
+      "address": "Da Nang, Vietnam",
+      "images": [
+        "/images/hotels/grand-sunrise.jpg"
+      ],
+      "roomType": "Double"
+    },
+    {
+      "name": "Ramana Saigon",
+      "rating": 4,
+      "description": "Central hotel in Ho Chi Minh City",
+      "address": "Ho Chi Minh, Vietnam",
+      "images": [
+        "/images/hotels/ramana-saigon.jpg"
+      ],
+      "roomType": "Double"
+    }
+  ],
+  "price": {
+    "listPrice": 65000,
+    "currency": "INR",
+    "priceNote": "Starting price per person (Twin Sharing)",
+    "discountedPrice": 59000
+  },
+  "template": "default",
+  "destination": "683ec2878e2e662b3d469eb5",
+  "tags": [
+    "683de2df832e1a016c238f1c",
+    "6839454e17c60e5fe53d935f",
+    "6839454917c60e5fe53d935b",
+    "683edd323ec21c3e58c265e3"
+  ],
+  "seoTitle": "Vibrant Vietnam Tour Package – 7 Nights Hanoi, Halong, Hoi An & Saigon | FCTRIPS",
+  "seoDescription": "Book your 7-night Vietnam tour with FCTRIPS – Explore Hanoi, Halong Bay, Da Nang, Hoi An & Ho Chi Minh with cruises, flights & 4-star stays from ₹59,000. Limited slots!",
+  "status": "published"
+}

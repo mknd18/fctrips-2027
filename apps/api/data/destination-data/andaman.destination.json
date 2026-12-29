@@ -1,0 +1,87 @@
+{
+    "name": "Andaman",
+    "title": "Discover Andaman – India's Pristine Island Paradise with Turquoise Waters & White Sand Beaches",
+    "excerpt": "Unwind in the Andamans – where palm-fringed beaches, coral reefs, and island adventures await.",
+    "content": "Andaman Islands, nestled in the Bay of Bengal, are India’s hidden tropical gem. With FCTRIPS - First Choice Trips, explore sun-drenched beaches, vibrant coral reefs, and dense tropical forests. Witness the historic Cellular Jail in Port Blair, relax on the powdery sands of Radhanagar Beach in Havelock, or snorkel in the turquoise waters of Neil Island. Discover hidden lagoons, go scuba diving with colorful marine life, or enjoy a romantic sunset cruise. Andaman is perfect for honeymooners, families, and nature lovers seeking an exotic escape without leaving India. With seamless planning, curated stays, and local expertise, FCTRIPS makes your Andaman getaway truly unforgettable.",
+    "featuredImage": "/images/andaman/andaman-1.jpg",
+    "images": [
+        "/images/andaman/andaman-2.jpg",
+        "/images/andaman/andaman-3.jpg",
+        "/images/andaman/andaman-4.jpg"
+    ],
+    "currency": "INR",
+    "weather": "Tropical; warm and humid year-round with a rainy season from May to September",
+    "bestTimeToVisit": "October to May for pleasant weather and calm seas ideal for beach activities",
+    "localLanguages": [
+        "Hindi",
+        "Bengali",
+        "Tamil",
+        "English"
+    ],
+    "localCuisine": [
+        "Seafood Curry",
+        "Fish Tikka",
+        "Coconut Prawn Curry",
+        "Andaman-style Crab Masala"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Havelock Island",
+            "description": "Famous for Radhanagar Beach, scuba diving, snorkeling, and serene beach resorts."
+        },
+        {
+            "name": "Neil Island",
+            "description": "Known for natural rock formations, clear waters, and peaceful, uncrowded beaches."
+        },
+        {
+            "name": "Port Blair",
+            "description": "Capital city with the historic Cellular Jail, museums, and water sports options."
+        },
+        {
+            "name": "Baratang Island",
+            "description": "Explore limestone caves, mud volcanoes, and mangrove creeks by boat."
+        },
+        {
+            "name": "Ross Island",
+            "description": "Colonial-era ruins surrounded by scenic views and peacocks, near Port Blair."
+        }
+    ],
+    "timeDifference": "Same as IST (GMT+5:30)",
+    "location": {
+        "country": "India",
+        "region": "Bay of Bengal",
+        "city": "Port Blair",
+        "coordinates": [
+            92.7386,
+            11.6234
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Andaman",
+        "list": [
+            "Swimwear and beachwear",
+            "Sunscreen, sunglasses, and hat",
+            "Valid ID proofs for flight and ferry travel",
+            "Waterproof bags and quick-dry towels",
+            "Power bank and waterproof phone case"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do I need a visa to visit Andaman?",
+                    "ans": "No visa is needed for Indian citizens. Carry government-issued ID proof for flight and hotel check-ins."
+                },
+                {
+                    "ques": "Is Andaman safe for solo or family travel?",
+                    "ans": "Yes, Andaman is safe and well-developed for solo, family, and honeymoon travelers. FCTRIPS ensures guided experiences."
+                }
+            ]
+        }
+    ],
+    "destinationType": "india",
+    "seoTitle": "Andaman Tour Packages 2025 – Explore Havelock, Neil & Port Blair",
+    "seoDescription": "Book your Andaman holiday with FCTRIPS - First Choice Trips. Budget-friendly tour packages to Havelock, Neil Island, and Port Blair. Ideal for couples, families & honeymooners from India."
+}

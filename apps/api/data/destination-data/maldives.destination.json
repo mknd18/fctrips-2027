@@ -1,0 +1,85 @@
+{
+    "name": "Maldives",
+    "title": "Maldives – A Dreamy Escape to Overwater Villas, Coral Reefs & Azure Lagoons",
+    "excerpt": "Experience the Maldives – where luxury meets nature in the Indian Ocean’s most serene paradise.",
+    "content": "The Maldives is the ultimate island getaway—a chain of coral atolls scattered across the Indian Ocean. With FCTRIPS - First Choice Trips, wake up in an overwater villa surrounded by crystal-clear lagoons, explore colorful coral reefs teeming with marine life, and indulge in world-class hospitality. Whether you’re snorkeling with manta rays, enjoying a couple’s spa, or dining under the stars on a private sandbank, every moment here feels like a dream. The Maldives is perfect for honeymooners, families, and those seeking a luxury escape. FCTRIPS ensures personalized experiences, seamless transfers, and the best resort stays to make your Maldives holiday unforgettable.",
+    "featuredImage": "/images/maldives/maldives-1.jpg",
+    "images": [
+        "/images/maldives/maldives-2.jpg",
+        "/images/maldives/maldives-3.jpg",
+        "/images/maldives/maldives-4.jpg"
+    ],
+    "currency": "MVR",
+    "weather": "Tropical; warm year-round with dry and wet monsoon seasons",
+    "bestTimeToVisit": "November to April for sunny days, calm seas, and the best underwater visibility",
+    "localLanguages": [
+        "Dhivehi",
+        "English"
+    ],
+    "localCuisine": [
+        "Mas Huni (tuna with coconut and onion)",
+        "Garudhiya (fragrant fish soup)",
+        "Fihunu Mas (grilled fish)",
+        "Maldivian Curry with Roshi"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Male",
+            "description": "The capital city offering local culture, mosques, markets, and a gateway to island resorts."
+        },
+        {
+            "name": "Maafushi",
+            "description": "A local island with budget stays, beaches, and water sports including parasailing and diving."
+        },
+        {
+            "name": "Vaavu Atoll",
+            "description": "Known for incredible diving and snorkeling spots including Alimatha House Reef and Shipwrecks."
+        },
+        {
+            "name": "Baa Atoll",
+            "description": "UNESCO Biosphere Reserve, famous for manta ray sightings and luxury resorts."
+        },
+        {
+            "name": "Hulhumale",
+            "description": "Man-made island with beaches, cafes, and direct access to Male International Airport."
+        }
+    ],
+    "timeDifference": "Maldives is 30 minutes behind IST (GMT+5)",
+    "location": {
+        "country": "Maldives",
+        "region": "Indian Ocean",
+        "city": "Male",
+        "coordinates": [
+            73.5089,
+            4.1755
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Maldives",
+        "list": [
+            "Beachwear and resort-casual clothing",
+            "Sunscreen, sunglasses, and flip-flops",
+            "Waterproof phone case and dry bag",
+            "Snorkeling gear (optional)",
+            "Valid passport with 6 months validity"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indian citizens need a visa for the Maldives?",
+                    "ans": "No, Indian travelers get a free visa-on-arrival for up to 90 days. Just carry a valid passport and hotel confirmation."
+                },
+                {
+                    "ques": "Is Maldives only for honeymooners?",
+                    "ans": "Not at all! While it's a top choice for couples, the Maldives is equally ideal for families, friends, and solo travelers. FCTRIPS tailors packages for all traveler types."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Maldives Tour Packages 2025 – Luxury Island Resorts & Honeymoon Deals",
+    "seoDescription": "Plan your Maldives holiday with FCTRIPS - First Choice Trips. Explore tour packages to luxury resorts, overwater villas, and local islands. Perfect for couples, families & solo travelers from India."
+}

@@ -1,0 +1,65 @@
+# Single .gitignore for the whole monorepo (apps/*, packages/*).
+
+# Dependencies / package manager
+node_modules/
+.pnpm-store/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build output
+dist/
+build/
+out/
+.next/
+.next-*/
+*.tsbuildinfo
+next-env.d.ts
+.turbo/
+.vercel/
+
+# Tests
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.ecosystem.example
+*.pem
+*.key
+
+# Runtime data
+/tmp/
+private-files/
+.clamav/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+
+# Claude Code: per-user local settings only (skills are shared)
+.claude/settings.local.json
+
+# Research archive is never vendored except pinned seeds (see docs/database/schema-strategy.md §2)

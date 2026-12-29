@@ -1,0 +1,164 @@
+{
+    "succcess": true,
+    "statusCode": 200,
+    "message": "Tags fetched successfully",
+    "data": {
+        "result": [
+            {
+                "_id": "6839454e17c60e5fe53d935f",
+                "name": "Honeymoon",
+                "slug": "honeymoon",
+                "description": "FCTRIPS crafts dream honeymoons to Bali, Maldives, and beyond. Luxury resorts, private villas, and romantic experiences tailored for newlyweds.",
+                "type": "package",
+                "featuredImage": "/images/tags/honeymoon.jpg",
+                "seoTitle": "Best Honeymoon Packages 2025 | FCTRIPS - First Choice Trips",
+                "seoDescription": "Book your perfect honeymoon with FCTRIPS. Curated destinations, all-inclusive deals, and stress-free planning for couples.",
+                "createdAt": "2025-05-30T05:42:38.964Z",
+                "updatedAt": "2025-05-30T05:42:38.964Z"
+            },
+            {
+                "_id": "6839454917c60e5fe53d935b",
+                "name": "Romantic",
+                "slug": "romantic",
+                "description": "Reignite love with FCTRIPS' couples' getaways—sunset cruises, private dinners, and boutique hotels for unforgettable moments.",
+                "type": "package",
+                "featuredImage": "/images/tags/romantic.jpg",
+                "seoTitle": "Romantic Vacations for Couples | FCTRIPS - First Choice Trips",
+                "seoDescription": "FCTRIPS designs intimate escapes to Paris, Santorini, and more. Surprise your partner with a tailor-made romantic trip.",
+                "createdAt": "2025-05-30T05:42:33.636Z",
+                "updatedAt": "2025-05-30T05:42:33.636Z"
+            },
+            {
+                "_id": "6839453a17c60e5fe53d9357",
+                "name": "Adventure",
+                "slug": "adventure",
+                "description": "Thrill-seeking trips by FCTRIPS: trekking, scuba diving, and safaris. For adrenaline junkies who crave authentic experiences.",
+                "type": "package",
+                "featuredImage": "/images/tags/adventure.jpg",
+                "seoTitle": "Adventure Travel Tours | FCTRIPS - First Choice Trips",
+                "seoDescription": "From Patagonia hikes to Amazon expeditions, FCTRIPS delivers heart-pumping adventures with expert guides.",
+                "createdAt": "2025-05-30T05:42:18.312Z",
+                "updatedAt": "2025-05-30T05:42:18.312Z"
+            },
+            {
+                "_id": "6839452b17c60e5fe53d9353",
+                "name": "Beach",
+                "slug": "beach",
+                "description": "FCTRIPS' top beach destinations: turquoise waters, palm-fringed shores, and luxury resorts for the ultimate relaxation.",
+                "type": "package",
+                "featuredImage": "/images/tags/beach.jpg",
+                "seoTitle": "Best Beach Vacations 2024 | FCTRIPS - First Choice Trips",
+                "seoDescription": "Escape to paradise with FCTRIPS. Maldives, Seychelles, and Caribbean beach resorts with exclusive perks.",
+                "createdAt": "2025-05-30T05:42:03.995Z",
+                "updatedAt": "2025-05-30T05:42:03.995Z"
+            },
+            {
+                "_id": "683944bb17c60e5fe53d9347",
+                "name": "Tradefair",
+                "slug": "tradefair",
+                "description": "FCTRIPS simplifies trade fair travel—flights, hotels, and logistics for global events like CES and Canton Fair.",
+                "type": "package",
+                "featuredImage": "/images/tags/tradefair.jpg",
+                "seoTitle": "Trade Fair Travel Packages | FCTRIPS - First Choice Trips",
+                "seoDescription": "Focus on business while FCTRIPS handles your trade fair trip. Stress-free accommodations and transport worldwide.",
+                "createdAt": "2025-05-30T05:40:11.677Z",
+                "updatedAt": "2025-05-30T05:40:11.677Z"
+            },
+            {
+                "_id": "683944b117c60e5fe53d9343",
+                "name": "Tradefair Guides",
+                "slug": "tradefair-guides",
+                "description": "FCTRIPS' expert guides to global trade fairs, exhibitions, and business travel tips.",
+                "type": "post",
+                "featuredImage": "/images/tags/tradefair-guides.jpg",
+                "seoTitle": "Trade Fair Travel Guides 2025 | FCTRIPS Blog",
+                "seoDescription": "Plan your business trips with FCTRIPS' curated guides to top trade fairs in 2025.",
+                "createdAt": "2025-05-30T05:40:01.516Z",
+                "updatedAt": "2025-05-30T05:40:01.516Z"
+            },
+            {
+                "_id": "683944a517c60e5fe53d933f",
+                "name": "Exhibition Guide",
+                "slug": "exhibition-guide",
+                "description": "Master trade exhibitions with FCTRIPS’ expert tips—booth setups, visitor hacks, and logistics.",
+                "type": "post",
+                "featuredImage": "/images/tags/exhibition-guide.jpg",
+                "seoTitle": "Trade Exhibition Survival Guide | FCTRIPS Blog",
+                "seoDescription": "Maximize your trade fair experience: exhibitor checklists, networking strategies, and more.",
+                "createdAt": "2025-05-30T05:39:49.027Z",
+                "updatedAt": "2025-05-30T05:39:49.027Z"
+            },
+            {
+                "_id": "6839449617c60e5fe53d933b",
+                "name": "Industry Conferences",
+                "slug": "industry-conferences",
+                "description": "Deep dives into sector-specific conferences—tech, healthcare, finance—with key insights from FCTRIPS.",
+                "type": "package",
+                "featuredImage": "/images/tags/industry-conferences.jpg",
+                "seoTitle": "2025 Industry Conferences Calendar | FCTRIPS",
+                "seoDescription": "Stay ahead with FCTRIPS’ curated list of top tech, medical, and finance conferences worldwide.",
+                "createdAt": "2025-05-30T05:39:34.214Z",
+                "updatedAt": "2025-05-30T05:39:34.214Z"
+            },
+            {
+                "_id": "6839448117c60e5fe53d9337",
+                "name": "Trade Show Checklist",
+                "slug": "trade-show-checklist",
+                "description": "FCTRIPS’ essential checklist for trade show success—packing, scheduling, and networking tools.",
+                "type": "post",
+                "featuredImage": "/images/tags/trade-show-checklist.jpg",
+                "seoTitle": "Ultimate Trade Show Preparation Checklist | FCTRIPS",
+                "seoDescription": "Don’t miss a thing! Download FCTRIPS’ printable checklist for stress-free trade show planning.",
+                "createdAt": "2025-05-30T05:39:13.549Z",
+                "updatedAt": "2025-05-30T05:39:13.549Z"
+            },
+            {
+                "_id": "6839447217c60e5fe53d9333",
+                "name": "Bucket List Travel",
+                "slug": "bucket-list-travel",
+                "description": "FCTRIPS' collection of once-in-a-lifetime destinations worth planning your 2025 travels around.",
+                "type": "post",
+                "featuredImage": "/images/tags/bucket-list-travel.jpg",
+                "seoTitle": "Ultimate 2025 Travel Bucket List | FCTRIPS",
+                "seoDescription": "FCTRIPS' expert selection of must-visit destinations for your 2025 travel bucket list.",
+                "createdAt": "2025-05-30T05:38:58.709Z",
+                "updatedAt": "2025-05-30T05:38:58.709Z"
+            },
+            {
+                "_id": "6839445c17c60e5fe53d932f",
+                "name": "Adventure Travel",
+                "slug": "adventure-travel",
+                "description": "FCTRIPS' picks for the most thrilling adventure destinations to explore in 2025.",
+                "type": "post",
+                "featuredImage": "/images/tags/adventure-travel.jpg",
+                "seoTitle": "Top Adventure Destinations for 2025 | FCTRIPS",
+                "seoDescription": "Get your adrenaline fix with FCTRIPS' selection of the best adventure travel spots for 2025.",
+                "createdAt": "2025-05-30T05:38:36.473Z",
+                "updatedAt": "2025-05-30T05:38:36.473Z"
+            },
+            {
+                "_id": "6839443a17c60e5fe53d932b",
+                "name": "Travel Trends 2025",
+                "slug": "travel-trends-2025",
+                "description": "FCTRIPS' insights into the most significant travel trends shaping tourism in 2025.",
+                "type": "post",
+                "featuredImage": "/images/tags/travel-trends.jpg",
+                "seoTitle": "2025 Travel Trends Report | FCTRIPS",
+                "seoDescription": "Stay ahead with FCTRIPS' analysis of the biggest travel trends for 2025.",
+                "createdAt": "2025-05-30T05:38:02.254Z",
+                "updatedAt": "2025-05-30T05:38:02.254Z"
+            }
+        ],
+        "pagination": {
+            "total": 12,
+            "page": 1,
+            "limit": 15,
+            "totalPages": 1
+        }
+    },
+    "request": {
+        "ip": "::1",
+        "method": "GET",
+        "url": "/api/v1/tag?limit=15"
+    }
+}

@@ -1,0 +1,160 @@
+{
+    "title": "Leh Ladakh Adventure with Pangong Lake & Nubra Valley",
+    "excerpt": "Explore Leh, Nubra & Pangong with FCTRIPS. Cross Khardung La, visit ancient monasteries & camp by lakeside in this thrilling 5N6D Ladakh adventure.",
+    "content": "Experience the ultimate Himalayan adventure with FCTRIPS – First Choice Trips. This 5N/6D journey covers Leh, Nubra Valley, Pangong Lake, and more. Cross the legendary Khardung La Pass (18,390 ft), marvel at the shifting hues of Pangong Lake, visit ancient Buddhist monasteries like Thiksey and Diskit, and camp beneath star-lit skies. Perfect for thrill-seekers and culture lovers alike, this tour combines breathtaking natural beauty with local traditions and unforgettable experiences.",
+    "durationNights": 5,
+    "featuredImage": "/images/ladakh/ladakh-1.jpg",
+    "images": [
+        "/images/ladakh/ladakh-2.jpg",
+        "/images/ladakh/ladakh-3.jpg",
+        "/images/ladakh/ladakh-4.jpg"
+    ],
+    "itinerary": [
+        {
+            "day": "Day 1",
+            "title": "Arrival in Leh – Acclimatize to the Himalayas",
+            "description": "Land at Leh Airport with breathtaking views of K2 and Nanga Parbat peaks. Transfer to your hotel for mandatory rest to acclimatize. In the evening, visit the serene Shanti Stupa for sunset views over Leh and explore local markets. Sip butter tea and soak in Ladakh’s unique vibe.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Dinner",
+            "highlights": [
+                "Airport Pickup with Mountain Views",
+                "Acclimatization Rest",
+                "Shanti Stupa Sunset Visit",
+                "Leh Market Exploration"
+            ]
+        },
+        {
+            "day": "Day 2",
+            "title": "Leh Sightseeing – Monasteries & Magnetic Hills",
+            "description": "Discover Leh’s cultural gems: Visit the Hall of Fame (tribute to Indian Army heroes), Gurudwara Pathar Sahib, and the gravity-defying Magnetic Hill. Witness the confluence of Indus-Zanskar Rivers and explore the 17th-century Leh Palace for panoramic views.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Hall of Fame Museum",
+                "Gurudwara Pathar Sahib",
+                "Magnetic Hill Phenomenon",
+                "Indus-Zanskar Confluence",
+                "Leh Palace Visit"
+            ]
+        },
+        {
+            "day": "Day 3",
+            "title": "Leh to Nubra Valley via Khardung La Pass",
+            "description": "Brace for an adventurous drive to Nubra Valley via Khardung La (world’s highest motorable road). Marvel at Karakoram ranges and sand dunes at Hunder. Opt for a Bactrian camel safari (extra cost) or ATV rides. Check into your camp under a star-lit desert sky.",
+            "stay": "Orchid Camps / Lashang, Nubra",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Khardung La Pass (18,390 ft)",
+                "Scenic Drive through Karakorams",
+                "Hunder Sand Dunes",
+                "Optional Bactrian Camel Safari"
+            ]
+        },
+        {
+            "day": "Day 4",
+            "title": "Nubra to Pangong Lake – 3 Idiots’ Paradise",
+            "description": "Journey to the ethereal Pangong Lake via Diskit Monastery (home to a 32m Maitreya Buddha statue). Navigate dirt roads and river crossings to reach the turquoise lake. Spend the evening photographing color-shifting waters and overnight in lakeside camps.",
+            "stay": "Lake View / Pangong Eco Resort",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Diskit Monastery Visit",
+                "Adventure-Filled Off-Road Drive",
+                "Pangong Lake Sunset Views",
+                "Lakeside Camping"
+            ]
+        },
+        {
+            "day": "Day 5",
+            "title": "Pangong to Leh via Chang La & Thiksey",
+            "description": "Wake up to Himalayan reflections on Pangong’s waters. Drive back to Leh via Chang La Pass (17,590 ft), stopping at Thiksey Monastery and Rancho School (3 Idiots fame). Return to Leh for a farewell dinner.",
+            "stay": "Hill Top / Nature Land, Leh",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Pangong Lake Morning Walk",
+                "Chang La Pass Crossing",
+                "Thiksey Monastery",
+                "Rancho School Visit"
+            ]
+        },
+        {
+            "day": "Day 6",
+            "title": "Departure – Fly Back with Himalayan Memories",
+            "description": "Transfer to Leh Airport with memories of snow-capped peaks, turquoise lakes, and Ladakhi hospitality. Optional: Extend your trip with Tso Moriri or Turtuk village.",
+            "meals": "Breakfast",
+            "highlights": [
+                "Private Airport Transfer",
+                "Last-minute Souvenir Shopping"
+            ]
+        }
+    ],
+    "inclusions": [
+        "5 Nights Accommodation (Leh Hotels + Nubra/Pangong Camps)",
+        "Daily Breakfast & Dinner (10 Meals Total)",
+        "Private Non-AC Vehicle (Scorpio/Innova)",
+        "All Transfers & Sightseeing as per Itinerary",
+        "Inner Line Permits for Restricted Areas",
+        "Meet & Greet at Leh Airport",
+        "Medical Kit & Oxygen Checkpoints"
+    ],
+    "exclusions": [
+        "Flights to/from Leh (Can be arranged separately)",
+        "GST @5%",
+        "Adventure Activities (Camel Safari, ATV Rides)",
+        "Monument Entry Fees",
+        "Lunch & Beverages",
+        "Travel Insurance",
+        "Heater Charges at Hotels/Camps"
+    ],
+    "packageCategory": {
+        "name": "leisure",
+        "grouping": "individual"
+    },
+    "stay": [
+        {
+            "name": "Hill Top / Nature Land",
+            "rating": 3,
+            "description": "Comfortable stay with mountain views in Leh",
+            "address": "Leh City, Ladakh",
+            "images": [
+                "/images/hotels/hilltop-leh.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "Orchid Camps / Lashang",
+            "rating": 3,
+            "description": "Swiss tents with basic amenities in Nubra Valley",
+            "address": "Hunder, Nubra Valley",
+            "images": [
+                "/images/hotels/orchid-camps.jpg"
+            ],
+            "roomType": "Tented"
+        },
+        {
+            "name": "Lake View / Pangong Eco Resort",
+            "rating": 3,
+            "description": "Lakeside camps with Pangong Lake views",
+            "address": "Spangmik, Pangong Lake",
+            "images": [
+                "/images/hotels/pangong-camp.jpg"
+            ],
+            "roomType": "Tented"
+        }
+    ],
+    "price": {
+        "listPrice": 35000,
+        "currency": "INR",
+        "priceNote": "Starting price per person (Double Sharing)",
+        "discountedPrice": 32500
+    },
+    "label": "trending",
+    "template": "default",
+    "destination": "683af2bd3f5ab6af1b36c73e",
+    "tags": [
+        "6839453a17c60e5fe53d9357",
+        "683de2df832e1a016c238f1c"
+    ],
+    "seoTitle": "Ladakh adventure tour package with Pangong Lake & Nubra Valley",
+    "seoDescription": "Book your Leh Ladakh Adventure with FCTRIPS – Pangong Lake, Nubra Valley, Khardung La Pass & monasteries in 6 days. Camp under the stars from just ₹32,500*.",
+    "status": "published"
+}

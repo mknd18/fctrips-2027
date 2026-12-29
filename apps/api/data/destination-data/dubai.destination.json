@@ -1,0 +1,87 @@
+{
+    "name": "Dubai",
+    "title": "Dubai – Where Desert Dreams Meet Skyscrapers, Shopping & Arabian Luxury",
+    "excerpt": "Discover Dubai – the futuristic city of gold, desert safaris, world records, and Arabian charm.",
+    "content": "Dubai is a dazzling fusion of modern innovation and rich Emirati culture. With FCTRIPS - First Choice Trips, explore iconic marvels like the Burj Khalifa, shop till you drop at Dubai Mall, and unwind at the stunning Palm Jumeirah. Embark on a thrilling desert safari with dune bashing, camel rides, and BBQ dinners under the stars. Experience luxury dining, global cuisines, and buzzing nightlife scenes in Dubai Marina. For families, enjoy theme parks like Motiongate and IMG Worlds. With year-round sunshine and seamless infrastructure, Dubai offers adventures, romance, and luxury for everyone. FCTRIPS ensures tailor-made Dubai holidays that are smooth, secure, and unforgettable.",
+    "featuredImage": "/images/dubai/dubai-1.jpg",
+    "images": [
+        "/images/dubai/dubai-2.jpg",
+        "/images/dubai/dubai-3.jpg",
+        "/images/dubai/dubai-4.jpg"
+    ],
+    "currency": "AED",
+    "weather": "Hot desert climate; extremely hot in summer, pleasant in winter",
+    "bestTimeToVisit": "November to March for cool weather, outdoor activities, and shopping festivals",
+    "localLanguages": [
+        "Arabic",
+        "English",
+        "Hindi"
+    ],
+    "localCuisine": [
+        "Shawarma",
+        "Mandi",
+        "Luqaimat (sweet dumplings)",
+        "Grilled Kebabs",
+        "Stuffed Camel (traditional on special occasions)"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Burj Khalifa",
+            "description": "World’s tallest tower with breathtaking city views from its observation decks."
+        },
+        {
+            "name": "Dubai Mall",
+            "description": "A mega shopping and entertainment hub featuring an aquarium, ice rink, and global brands."
+        },
+        {
+            "name": "Desert Safari",
+            "description": "Thrilling dunes experience with quad biking, camel rides, and cultural performances."
+        },
+        {
+            "name": "Palm Jumeirah",
+            "description": "Man-made island known for luxury resorts, beachfront dining, and Atlantis Aquaventure Waterpark."
+        },
+        {
+            "name": "Dubai Marina",
+            "description": "Chic waterfront district filled with skyscrapers, cafes, cruises, and nightlife."
+        }
+    ],
+    "timeDifference": "Dubai is 1 hour and 30 minutes behind IST (GMT+4)",
+    "location": {
+        "country": "United Arab Emirates",
+        "region": "Middle East",
+        "city": "Dubai",
+        "coordinates": [
+            55.2708,
+            25.2048
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Dubai",
+        "list": [
+            "Light, modest clothing (especially for public areas)",
+            "Sunglasses, sunscreen, and a sunhat",
+            "Valid passport with minimum 6-month validity",
+            "Travel insurance and return flight proof",
+            "Universal adapter and power bank"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indians need a visa for Dubai?",
+                    "ans": "Yes, Indian passport holders require a UAE tourist visa. FCTRIPS provides quick visa assistance for your trip."
+                },
+                {
+                    "ques": "Is Dubai family and child-friendly?",
+                    "ans": "Absolutely! Dubai offers family-friendly attractions like water parks, aquariums, Legoland, and desert adventures."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Dubai Tour Packages 2025 – Explore Burj Khalifa, Desert Safari & Luxury Holidays",
+    "seoDescription": "Book Dubai tour packages with FCTRIPS. Enjoy Burj Khalifa, Desert Safari & luxury stays. Ideal for Indian families, couples & groups."
+}

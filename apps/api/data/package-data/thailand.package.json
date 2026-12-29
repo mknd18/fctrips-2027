@@ -1,0 +1,146 @@
+{
+    "title": "Thailand - Phuket & Krabi Tour with Island Hopping, Beaches & Nightlife ",
+    "excerpt": "Explore the best of Thailand in 6 days! Discover Krabi’s scenic islands, Phuket’s beaches, and vibrant nightlife. Perfect for couples, adventurers, and first-time travelers.",
+    "content": "Experience Thailand’s tropical charm with FCTRIPS on this unforgettable 5-night, 6-day tour across Phuket and Krabi. Cruise through crystal-clear waters to explore iconic islands like Phi Phi, Chicken, and Poda. Relax on white-sand beaches, snorkel among vibrant coral reefs, and indulge in Thai cuisine. Enjoy thrilling nightlife at Patong, witness cultural wonders at Wat Chalong, and watch sunsets from Promthep Cape. Whether you're a couple, a solo traveler, or a group of friends, this tour promises adventure, relaxation, and lasting memories.",
+    "durationNights": 5,
+    "featuredImage": "/images/thailand/thailand-1.jpg",
+    "images": [
+        "/images/thailand/thailand-2.jpg",
+        "/images/thailand/thailand-3.jpg",
+        "/images/thailand/thailand-4.jpg"
+    ],
+    "itinerary": [
+        {
+            "day": "Day 1",
+            "title": "Arrive in Phuket – Transfer to Krabi",
+            "description": "Arrive at Phuket International Airport and complete your Visa on Arrival (self-paid). Our team will transfer you to your hotel in Krabi. Spend the evening enjoying Ao Nang’s beach bars, shopping streets, and sunset views.",
+            "stay": "Deevana Plaza Aonang / Hula Hula Resort, Krabi",
+            "meals": "None",
+            "highlights": [
+                "Airport to Krabi Private Transfer",
+                "Ao Nang Night Market",
+                "Beachfront Dining"
+            ]
+        },
+        {
+            "day": "Day 2",
+            "title": "Krabi 4-Island Tour by Longtail Boat",
+            "description": "Hop on a longtail boat to explore Phra Nang Cave Beach, Tup Island, Chicken Island, and Poda Island. Swim in turquoise lagoons, walk the sandbar, and enjoy a picnic lunch on the beach.",
+            "stay": "Deevana Plaza Aonang / Hula Hula Resort, Krabi",
+            "meals": "Breakfast + Lunch",
+            "highlights": [
+                "Island Hopping by Longtail Boat",
+                "Snorkeling & Beach Picnic",
+                "Tup Island Sandbar Experience"
+            ]
+        },
+        {
+            "day": "Day 3",
+            "title": "Transfer to Phuket – Leisure Day",
+            "description": "After breakfast, travel to Phuket. Spend the day at leisure: enjoy your resort’s amenities, relax at Patong Beach, or shop at Jungceylon Mall. Optional: Thai massage or cabaret show in the evening.",
+            "stay": "The Charm Resort / Ashlee Plaza, Phuket",
+            "meals": "Breakfast",
+            "highlights": [
+                "Scenic Krabi to Phuket Drive",
+                "Relax at Patong Beach",
+                "Explore Night Markets"
+            ]
+        },
+        {
+            "day": "Day 4",
+            "title": "Full-Day Phi Phi Islands Tour by Big Boat",
+            "description": "Cruise to the famous Phi Phi Islands. Visit Maya Bay (as seen in ‘The Beach’), snorkel in Loh Samah Bay, and relax at Monkey Beach. Enjoy lunch at Phi Phi Don and swim in emerald waters.",
+            "stay": "The Charm Resort / Ashlee Plaza, Phuket",
+            "meals": "Breakfast + Lunch",
+            "highlights": [
+                "Big Boat Cruise to Phi Phi",
+                "Snorkeling & Beach Time",
+                "Lunch with Ocean Views"
+            ]
+        },
+        {
+            "day": "Day 5",
+            "title": "Phuket City Tour – Temples, Culture & Views",
+            "description": "Explore Phuket’s heritage on a city tour. Visit Wat Chalong Temple, explore Old Phuket Town’s colonial streets, and shop for local products. End your day with sunset views from Promthep Cape.",
+            "stay": "The Charm Resort / Ashlee Plaza, Phuket",
+            "meals": "Breakfast",
+            "highlights": [
+                "Wat Chalong Visit",
+                "Old Town Architecture Walk",
+                "Promthep Cape Sunset"
+            ]
+        },
+        {
+            "day": "Day 6",
+            "title": "Farewell Thailand – Departure",
+            "description": "Check out and transfer to Phuket Airport. Carry unforgettable memories of your Thai island adventure.",
+            "meals": "Breakfast",
+            "highlights": [
+                "Airport Transfer",
+                "Souvenir Shopping (Optional)"
+            ]
+        }
+    ],
+    "inclusions": [
+        "5 Nights Stay in 3-4 Star Hotels (Twin/Double Sharing)",
+        "Daily Breakfast + 2 Lunches during Island Tours",
+        "Private Airport & Inter-Hotel Transfers",
+        "Phi Phi Islands Tour by Big Boat (Shared)",
+        "Krabi 4-Island Tour by Longtail Boat (Shared)",
+        "Phuket City Tour (Shared)",
+        "Travel Insurance",
+        "All Applicable Taxes"
+    ],
+    "exclusions": [
+        "International Flights",
+        "Thailand Visa on Arrival (~THB 2000/person)",
+        "TCS @5% (Refundable)",
+        "Optional Activities (Scuba Diving, Jet Ski, etc.)",
+        "Meals Not Mentioned",
+        "Personal Expenses (Laundry, Tips, etc.)"
+    ],
+    "packageCategory": {
+        "name": "leisure",
+        "grouping": "individual"
+    },
+    "stay": [
+        {
+            "name": "Deevana Plaza Aonang / Hula Hula Resort",
+            "rating": 4,
+            "description": "Stylish 4-star hotel near Ao Nang Beach in Krabi with tropical gardens and pool access.",
+            "address": "Ao Nang, Krabi",
+            "images": [
+                "/images/hotels/deevana-krabi.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "The Charm Resort / Ashlee Plaza",
+            "rating": 4,
+            "description": "Modern beachside resort in Phuket with rooftop pool and easy access to Patong nightlife.",
+            "address": "Patong/Karon, Phuket",
+            "images": [
+                "/images/hotels/charm-phuket.jpg"
+            ],
+            "roomType": "Double"
+        }
+    ],
+    "price": {
+        "listPrice": 45000,
+        "currency": "INR",
+        "priceNote": "Starting price per person (Double Sharing)",
+        "discountedPrice": 39900
+    },
+    "label": "trending",
+    "template": "default",
+    "destination": "683e9bbeae7ff2a70392e24f",
+    "tags": [
+        "683de2df832e1a016c238f1c",
+        "6839454e17c60e5fe53d935f",
+        "6839454917c60e5fe53d935b",
+        "6839452b17c60e5fe53d9353"
+    ],
+    "seoTitle": "Thailand 5N6D Tour – Phuket & Krabi Island Hopping Package",
+    "seoDescription": "Book your Thailand 5N6D package with FCTRIPS. Includes Phi Phi, Krabi 4-islands, Phuket city tour, hotels, meals & transfers. Starts at ₹39,900. Perfect for couples & beach lovers.",
+    "status": "published"
+}

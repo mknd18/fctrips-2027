@@ -1,0 +1,153 @@
+{
+    "title": "Andaman Tour Package – Port Blair, Havelock & Neil Island",
+    "excerpt": "Escape to India’s tropical paradise. Pristine beaches, coral reefs & historic Cellular Jail await in this 5-night island-hopping adventure.",
+    "content": "Discover the untouched beauty of the Andaman Islands on this 5-night, 6-day tour covering Port Blair, Havelock, and Neil Island. Snorkel at Elephant Beach, witness the iconic Cellular Jail light show, and unwind at Radhanagar Beach (Asia’s best beach). Cruise through turquoise waters on premium ferries, explore natural coral bridges, and savor beachfront sunsets. Perfect for honeymooners and adventurers alike!",
+    "durationNights": 5,
+    "featuredImage": "/images/andaman/andaman-1.jpg",
+    "images": [
+        "/images/andaman/andaman-2.jpg",
+        "/images/andaman/andaman-3.jpg",
+        "/images/andaman/andaman-4.jpg"
+    ],
+    "itinerary": [
+        {
+            "day": "Day 1",
+            "title": "Arrival in Port Blair – History & Beaches",
+            "description": "Land at Veer Savarkar Airport and transfer to your hotel. Visit Corbyn’s Cove Beach for a dip in turquoise waters. In the evening, attend the stirring Sound & Light Show at Cellular Jail, reliving India’s freedom struggle.",
+            "stay": "Hotel Shompen / Mansha Regency, Port Blair",
+            "meals": "Dinner",
+            "highlights": [
+                "Corbyn’s Cove Beach Visit",
+                "Cellular Jail Light & Sound Show",
+                "Port Blair City Orientation"
+            ]
+        },
+        {
+            "day": "Day 2",
+            "title": "Port Blair to Havelock – Radhanagar Beach Bliss",
+            "description": "Cruise to Havelock Island via premium ferry. Spend the afternoon at Radhanagar Beach (voted Asia’s best), where white sands meet azure waves. Unwind with a coconut in hand as the sun dips below the horizon.",
+            "stay": "Aquays Resort / Symphony Palms, Havelock",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Scenic Ferry to Havelock",
+                "Radhanagar Beach Sunset",
+                "Beachfront Leisure Time"
+            ]
+        },
+        {
+            "day": "Day 3",
+            "title": "Elephant Beach Snorkeling Adventure",
+            "description": "Boat ride to Elephant Beach for a complimentary snorkeling session amid vibrant coral reefs. Spot parrotfish, clownfish, and more in crystal-clear waters. Return to Havelock for a relaxed evening.",
+            "stay": "Aquays Resort / Symphony Palms, Havelock",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Snorkeling at Elephant Beach",
+                "Coral Reef Exploration",
+                "Boat Ride Through Mangroves"
+            ]
+        },
+        {
+            "day": "Day 4",
+            "title": "Havelock to Neil Island – Natural Coral Bridge",
+            "description": "Ferry to Neil Island and visit Laxmanpur Beach. Walk across a natural coral bridge during low tide and witness a mesmerizing sunset. The slow pace of island life will enchant you.",
+            "stay": "Pearl Park Resort / Summer Sand, Neil Island",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Laxmanpur Beach Coral Bridge",
+                "Neil Island Sunset Views",
+                "Local Village Exploration"
+            ]
+        },
+        {
+            "day": "Day 5",
+            "title": "Neil Island to Port Blair – Leisure & Shopping",
+            "description": "Morning at Bharatpur Beach (optional water sports). Ferry back to Port Blair for souvenir shopping at Aberdeen Bazaar. Pick up seashell crafts and local spices.",
+            "stay": "Hotel Shompen / Mansha Regency, Port Blair",
+            "meals": "Breakfast + Dinner",
+            "highlights": [
+                "Bharatpur Beach Relaxation",
+                "Aberdeen Bazaar Shopping",
+                "Farewell Dinner"
+            ]
+        },
+        {
+            "day": "Day 6",
+            "title": "Departure – Memories for a Lifetime",
+            "description": "Transfer to the airport with memories of palm-fringed beaches and vibrant marine life. Extend your trip to Baratang Island (optional) for limestone caves.",
+            "meals": "Breakfast",
+            "highlights": [
+                "Airport Transfer",
+                "Last-minute Beach Walks"
+            ]
+        }
+    ],
+    "inclusions": [
+        "5 Nights in 3-4 Star Resorts (Twin/Double Sharing)",
+        "Daily Breakfast + Dinner (5 Each)",
+        "Private AC Transfers & Sightseeing",
+        "Premium Ferry Tickets (Makruzz/Nautika): Port Blair ↔ Havelock ↔ Neil",
+        "Elephant Beach Boat Ride + Complimentary Snorkeling",
+        "Cellular Jail Entry + Light & Sound Show Tickets",
+        "All Permits & Island Entry Fees",
+        "24/7 FCTRIPS Support"
+    ],
+    "exclusions": [
+        "Flights",
+        "GST @5% as per Govt.",
+        "Water Sports (Scuba, Jet Ski)",
+        "Personal Expenses (Tips, Laundry, etc.)",
+        "Camera Fees at Monuments"
+    ],
+    "packageCategory": {
+        "name": "leisure",
+        "grouping": "individual"
+    },
+    "stay": [
+        {
+            "name": "Hotel Shompen / Mansha Regency",
+            "rating": 3,
+            "description": "Comfortable stay in Port Blair city center",
+            "address": "Port Blair, Andaman",
+            "images": [
+                "/images/hotels/shompen-portblair.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "Aquays Resort / Symphony Palms",
+            "rating": 4,
+            "description": "Beachfront cottages in Havelock",
+            "address": "Havelock Island",
+            "images": [
+                "/images/hotels/aquays-havelock.jpg"
+            ],
+            "roomType": "Double"
+        },
+        {
+            "name": "Pearl Park Resort / Summer Sand",
+            "rating": 3,
+            "description": "Tranquil stays near Neil Island beaches",
+            "address": "Neil Island",
+            "images": [
+                "/images/hotels/pearlpark-neil.jpg"
+            ],
+            "roomType": "Double"
+        }
+    ],
+    "price": {
+        "listPrice": 55700,
+        "currency": "INR",
+        "priceNote": "Starting price per person (Twin Sharing)",
+        "discountedPrice": 49900
+    },
+    "template": "default",
+    "destination": "683ec319240236235ef0e1ab",
+    "tags": [
+        "6839454e17c60e5fe53d935f",
+        "6839454917c60e5fe53d935b",
+        "683de2df832e1a016c238f1c"
+    ],
+    "seoTitle": "Andaman Tour Package 5 Nights – Havelock, Neil Island",
+    "seoDescription": "Explore Port Blair, Radhanagar Beach & snorkeling in Andaman. Includes ferries, resorts & sightseeing",
+    "status": "published"
+}

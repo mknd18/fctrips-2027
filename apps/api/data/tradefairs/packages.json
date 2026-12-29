@@ -1,0 +1,627 @@
+[
+  {
+    "title": "Sign China & DPES Guangzhou 2027",
+    "slug": "sign-china-dpes-guangzhou",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "Sign China & DPES Sign Expo China",
+      "startsOn": "2027-02-21",
+      "endsOn": "2027-02-27",
+      "city": "Shenzhen and Guangzhou",
+      "country": "China",
+      "venue": "Shenzhen Convention & Exhibition Center, Futian, and Canton Fair Complex Area B, Guangzhou",
+      "region": "china",
+      "exhibitorsNote": "800+ and 1,500+ exhibitors expected"
+    },
+    "price": {
+      "listPrice": 118499,
+      "currency": "INR",
+      "priceNote": "Per person on twin or double sharing, plus 5% GST and 2% TCS"
+    },
+    "occupancyPrice": {
+      "single": {
+        "listPrice": 136999,
+        "currency": "INR",
+        "priceNote": "₹1,18,499 plus ₹18,500 single supplement"
+      },
+      "double": {
+        "listPrice": 118499,
+        "currency": "INR"
+      }
+    },
+    "featuredImage": "/images/tradefairs/sign-china-dpes-guangzhou.jpg",
+    "excerpt": "Two signage and printing fairs in one trip: Sign China in Shenzhen and DPES in Guangzhou. 6 nights with Air India flights from Delhi, visas, hotels and Indian dinners.",
+    "content": "See two signage and digital printing fairs in one trip. Sign China, in its 29th edition, runs from 21 to 23 February 2027 at the Shenzhen Convention & Exhibition Center and covers signage, digital printing, LED and digital signage. DPES Sign Expo China, in its 34th edition, runs from 24 to 27 February in Area B of the Canton Fair Complex in Guangzhou, alongside the DPES Textile Printing & Embroidery Expo. This 6-night group tour from Delhi gives you two days at each fair, then a half-day city tour and a night in Hong Kong, with a dedicated FCTRIPS tour manager throughout.",
+    "durationNights": 6,
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "20-21 February: Delhi to Shenzhen via Hong Kong",
+        "description": "Fly from Delhi on 20 February with Air India AI-314 at 22:40 and land in Hong Kong at 06:15 on 21 February. Cross the border to Shenzhen with the group and check in. Dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Dinner",
+        "highlights": [
+          "Air India AI-314, Delhi 22:40 to Hong Kong 06:15",
+          "Group transfer to Shenzhen"
+        ]
+      },
+      {
+        "day": "Day 2",
+        "title": "22 February: Sign China, day 1",
+        "description": "Visit Sign China at the Shenzhen Convention & Exhibition Center, Futian, in halls 1, 2 and 9, open from 9:00 to 17:00. Dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at Sign China",
+          "Halls 1, 2 and 9"
+        ]
+      },
+      {
+        "day": "Day 3",
+        "title": "23 February: Sign China, day 2",
+        "description": "Visit Sign China on the final day of the fair. Dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Final day of Sign China"
+        ]
+      },
+      {
+        "day": "Day 4",
+        "title": "24 February: Guangzhou and DPES, day 1",
+        "description": "Check out early and transfer to Guangzhou. Visit DPES Sign Expo China in Area B of the Canton Fair Complex, open from 9:30 to 17:30. Dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 4-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Transfer to Guangzhou",
+          "Opening day of DPES Sign Expo China"
+        ]
+      },
+      {
+        "day": "Day 5",
+        "title": "25 February: DPES, day 2",
+        "description": "Return to DPES Sign Expo China, open from 9:30 to 17:30. Dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 4-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at DPES Sign Expo China"
+        ]
+      },
+      {
+        "day": "Day 6",
+        "title": "26 February: Hong Kong city tour",
+        "description": "Transfer to Hong Kong for a half-day city tour, dinner at an Indian restaurant and one night before the flight home.",
+        "stay": "Accommodation in a 4-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Half-day Hong Kong city tour",
+          "Overnight stay in Hong Kong"
+        ]
+      },
+      {
+        "day": "Day 7",
+        "title": "27 February: Flight home",
+        "description": "Transfer to Hong Kong International Airport for Air India AI-315 at 08:15, landing in Delhi at 12:05.",
+        "highlights": [
+          "Air India AI-315, Hong Kong 08:15 to Delhi 12:05"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Return economy flights from Delhi",
+      "6 nights in 4 and 5-star hotels",
+      "China 144 visa and Hong Kong visa",
+      "Entry pass for both fairs",
+      "Daily buffet breakfast and Indian dinner",
+      "Airport and daily fair transfers by coach",
+      "English-speaking guide and FCTRIPS tour manager",
+      "Indian dinners (Jain, veg or non-veg) at Indian restaurants",
+      "Airport transfers by air-conditioned coach and ferry, as per itinerary",
+      "Overseas travel insurance up to 55 years of age",
+      "2 bottles of water per person per day during coach transfers",
+      "Travel kit",
+      "Hotel taxes and service charges"
+    ],
+    "exclusions": [
+      "5% GST and 2% TCS on the whole package",
+      "Single room: ₹18,500 extra per person",
+      "Lunches and meals not listed under inclusions",
+      "Personal expenses such as minibar, laundry, phone calls, room service and shopping",
+      "Increases in airfare, airport taxes, fuel surcharge or government levies",
+      "Changes in foreign exchange rates",
+      "Visa rejection, re-application or documentation charges",
+      "Expenses caused by flight delays, cancellations, natural calamities or other events beyond our control",
+      "Travel insurance for passengers above 55 years",
+      "Porterage at airports and hotels",
+      "Tips for the driver, guide and tour manager (USD 25 per person)",
+      "Anything not listed under inclusions"
+    ],
+    "termsAndConditions": [
+      "A non-refundable registration fee of ₹60,000 per person is required at booking, with the completed registration form and all documents.",
+      "Full payment is due at least 4 weeks before departure, by 23 January 2027. Late payment may lead to cancellation or a change of departure date.",
+      "If the selected hotel is unavailable, FCTRIPS may provide a comparable hotel of similar standard and category. Any price difference is payable by the client.",
+      "Group air tickets are non-refundable. Date changes are possible only before tickets are issued, subject to airline approval and any fare difference.",
+      "Seat or cabin upgrades can only be requested from the airline at the airport, subject to availability and extra charges.",
+      "Changes to a confirmed itinerary must be requested in writing."
+    ],
+    "stay": [
+      {
+        "name": "5-star premium property",
+        "rating": 5,
+        "address": "Shenzhen, China",
+        "roomType": "Twin"
+      },
+      {
+        "name": "4-star premium property",
+        "rating": 4,
+        "address": "Guangzhou, China",
+        "roomType": "Twin"
+      },
+      {
+        "name": "4-star premium property",
+        "rating": 4,
+        "address": "Hong Kong",
+        "roomType": "Twin"
+      }
+    ],
+    "seoTitle": "Sign China & DPES Guangzhou 2027 Tour Package",
+    "seoDescription": "Visit Sign China Shenzhen and DPES Guangzhou in February 2027: 6 nights from Delhi with flights, visas, hotels and Indian dinners. From ₹1,18,499 per person."
+  },
+  {
+    "title": "APPP EXPO 2027",
+    "slug": "appp-expo",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "APPP EXPO",
+      "startsOn": "2027-03-03",
+      "endsOn": "2027-03-06",
+      "city": "Shanghai",
+      "country": "China",
+      "venue": "NECC Shanghai",
+      "region": "china",
+      "exhibitorsNote": "1,700+ exhibitors"
+    },
+    "price": {
+      "listPrice": 119500,
+      "currency": "INR",
+      "priceNote": "Per person on twin or double sharing, plus 5% GST and 2% TCS"
+    },
+    "featuredImage": "/images/tradefairs/appp-expo.jpg",
+    "inclusions": [
+      "Return economy flights from Delhi",
+      "4 nights in a 5-star Shanghai hotel",
+      "China single-entry visa (one application)",
+      "Fair entry pass",
+      "Daily buffet breakfast and Indian dinner",
+      "Airport and daily fair transfers by coach",
+      "English-speaking guide and FCTRIPS tour manager",
+      "Indian dinners (Jain, veg or non-veg) by our in-house Indian chef, with a selection of soft drinks, juices, whisky and beer",
+      "Shanghai shopping stop and evening Huangpu River cruise",
+      "One special gala dinner",
+      "Overseas travel insurance up to 55 years of age",
+      "2 bottles of water per person per day during coach transfers",
+      "Travel kit",
+      "Hotel taxes and service charges"
+    ],
+    "excerpt": "Visit APPP EXPO 2027 in Shanghai with FCTRIPS: 4 nights in a 5-star hotel, return flights from Delhi, China visa, Indian dinners and daily transfers to the fair.",
+    "content": "APPP EXPO Shanghai, founded in 1993, holds its 34th edition from 3 to 6 March 2027 at NECC Shanghai. It covers advertising, printing and packaging: digital and textile printing, inkjet and industrial applications, signs and digital signage, LED, engraving machines, retail design and exhibition display. This 4-night group tour from Delhi includes return flights, a 5-star hotel in Hongqiao about 20 minutes from the fair, three days at the exhibition, a Huangpu River cruise and a city tour, with a dedicated FCTRIPS tour manager throughout.",
+    "durationNights": 4,
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "2 March: Delhi to Shanghai",
+        "description": "Fly from Delhi on Air India AI-352 at 12:05 and land at Shanghai Pudong at 20:20. Transfer to the hotel, with dinner at an Indian restaurant.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Dinner",
+        "highlights": [
+          "Air India AI-352, Delhi 12:05 to Shanghai 20:20",
+          "Dinner at an Indian restaurant"
+        ]
+      },
+      {
+        "day": "Day 2",
+        "title": "3 March: APPP EXPO, day 1",
+        "description": "After breakfast, travel by coach to APPP EXPO at NECC Shanghai for the opening day of the fair. Return to the hotel for dinner.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at APPP EXPO",
+          "Coach transfers to and from the fair"
+        ]
+      },
+      {
+        "day": "Day 3",
+        "title": "4 March: APPP EXPO, day 2",
+        "description": "After breakfast, return to APPP EXPO for a second day of meetings and stands. Dinner is at the hotel.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at APPP EXPO",
+          "Coach transfers to and from the fair"
+        ]
+      },
+      {
+        "day": "Day 4",
+        "title": "5 March: APPP EXPO and Huangpu River cruise",
+        "description": "After breakfast, visit APPP EXPO for the third day, followed by an evening cruise on the Huangpu River. Dinner is at the hotel.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Third day at APPP EXPO",
+          "Evening Huangpu River cruise"
+        ]
+      },
+      {
+        "day": "Day 5",
+        "title": "6 March: City tour and flight home",
+        "description": "After breakfast, check out for a shopping stop and a city tour. Transfer to Shanghai Pudong for Air India AI-351 at 22:00, which lands in Delhi at 02:30 the next morning.",
+        "meals": "Breakfast",
+        "highlights": [
+          "Shopping stop and city tour",
+          "Air India AI-351, Shanghai 22:00 to Delhi 02:30"
+        ]
+      }
+    ],
+    "exclusions": [
+      "5% GST and 2% TCS on the whole package",
+      "Single room: ₹16,500 extra per person",
+      "Lunches and meals not listed under inclusions. A packed Indian lunch can be arranged at extra cost",
+      "Personal expenses such as minibar, laundry, phone calls, room service and shopping",
+      "Increases in airfare, airport taxes, fuel surcharge or government levies",
+      "Visa rejection, re-application or documentation charges",
+      "Expenses caused by flight delays, cancellations, natural calamities or other events beyond our control",
+      "Travel insurance for passengers above 55 years",
+      "Porterage at airports and hotels",
+      "Tips for the driver, guide and tour manager (USD 25 per person)",
+      "Anything not listed under inclusions"
+    ],
+    "termsAndConditions": [
+      "A non-refundable registration fee of ₹75,000 per person is required at booking, with the completed registration form and all documents.",
+      "Full payment is due at least 4 weeks before departure. Late payment may lead to cancellation or a change of departure date.",
+      "If the selected hotel is unavailable, FCTRIPS may provide a comparable hotel of similar standard and category. Any price difference is payable by the client.",
+      "Group air tickets are non-refundable. Date changes are possible only before tickets are issued, subject to airline approval and any fare difference.",
+      "Seat or cabin upgrades can only be requested from the airline at the airport, subject to availability and extra charges.",
+      "Changes to a confirmed itinerary must be requested in writing.",
+      "The price is based on a minimum group of 25 adults travelling together. If the group is smaller, FCTRIPS may revise the price, services or departure arrangements.",
+      "Hotel check-in is at 15:00 and check-out at 12:00.",
+      "Any increase in foreign exchange rates that affects transport, hotels or land arrangements is payable by the client.",
+      "FCTRIPS is not responsible for expenses caused by flight delays, schedule changes, missed connections or cancellations. Unused services are not refunded.",
+      "FCTRIPS is not responsible for changes in the dates, venue or profile of a fair, or for its postponement or cancellation.",
+      "Single travellers may have to pay a single occupancy supplement if no room-sharing partner is available.",
+      "FCTRIPS only helps with visa applications and is not responsible for approvals, refusals or delays. Cancellation charges apply if a visa is refused.",
+      "Cancellation charges, in addition to the non-refundable registration fee: more than 45 days before departure, ₹75,000 per person; 45 to 31 days, 75% of the package cost; 30 days or less, 100% of the package cost.",
+      "Passengers are responsible for a valid passport, visa and travel documents.",
+      "FCTRIPS may amend these terms without prior notice."
+    ],
+    "stay": [
+      {
+        "name": "5-star premium property",
+        "rating": 5,
+        "address": "Shanghai, China",
+        "roomType": "Twin"
+      }
+    ],
+    "seoTitle": "APPP EXPO Shanghai 2027 Tour Package from Delhi",
+    "seoDescription": "APPP EXPO 2027 package from Delhi: 4 nights in Shanghai, flights, visa, 5-star hotel, Indian dinners and daily fair transfers. From ₹1,19,500 per person.",
+    "occupancyPrice": {
+      "single": {
+        "listPrice": 136000,
+        "currency": "INR",
+        "priceNote": "₹1,19,500 plus ₹16,500 single supplement"
+      },
+      "double": {
+        "listPrice": 119500,
+        "currency": "INR"
+      }
+    }
+  },
+  {
+    "title": "CAC China 2027",
+    "slug": "cac-china",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "CAC China",
+      "startsOn": "2027-03-24",
+      "endsOn": "2027-03-26",
+      "city": "Shanghai",
+      "country": "China",
+      "venue": "NECC Shanghai",
+      "region": "china",
+      "exhibitorsNote": "2,300+ exhibitors"
+    },
+    "price": {
+      "listPrice": 115000,
+      "currency": "INR",
+      "priceNote": "Starting price per person from India"
+    },
+    "featuredImage": "/images/tradefairs/cac-china.jpg",
+    "inclusions": [
+      "Return Flights",
+      "Hotel Stay",
+      "Visa Assistance",
+      "Fair Entry",
+      "Airport Transfers",
+      "Local Guide"
+    ]
+  },
+  {
+    "title": "Chinaplas 2027",
+    "slug": "chinaplas",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "Chinaplas",
+      "startsOn": "2027-04-13",
+      "endsOn": "2027-04-16",
+      "city": "Shenzhen",
+      "country": "China",
+      "venue": "Shenzhen World Exhibition & Convention Center, Bao'an",
+      "region": "china",
+      "exhibitorsNote": "4,700+ exhibitors"
+    },
+    "price": {
+      "listPrice": 115000,
+      "currency": "INR",
+      "priceNote": "Starting price per person from India"
+    },
+    "featuredImage": "/images/tradefairs/chinaplas.jpg",
+    "inclusions": [
+      "Return Flights",
+      "Hotel Stay",
+      "Visa Assistance",
+      "Fair Entry",
+      "Airport Transfers",
+      "Local Guide"
+    ]
+  },
+  {
+    "title": "Canton Fair 2027",
+    "slug": "canton-fair",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "Canton Fair",
+      "startsOn": "2027-04-15",
+      "endsOn": "2027-04-19",
+      "city": "Guangzhou",
+      "country": "China",
+      "venue": "China Import and Export Fair Complex",
+      "region": "china",
+      "exhibitorsNote": "Around 12,000 exhibitors in Phase 1 (2026)"
+    },
+    "price": {
+      "listPrice": 128499,
+      "currency": "INR",
+      "priceNote": "Per person including flights, on twin or double sharing, plus 5% GST and 2% TCS"
+    },
+    "featuredImage": "/images/tradefairs/canton-fair.jpg",
+    "inclusions": [
+      "Return economy flights from Delhi",
+      "4 nights in a 5-star Guangzhou hotel",
+      "1 night in a 4-star Hong Kong hotel",
+      "Fair entry pass",
+      "Daily buffet breakfast and Indian dinner",
+      "Coach transfers, daily to the Canton Fair",
+      "English-speaking guide and FCTRIPS tour manager",
+      "Visa assistance",
+      "Continental breakfast with Indian dishes and masala tea",
+      "Indian dinners in Guangzhou (Jain, veg or non-veg) by our in-house Indian chef, with a selection of soft drinks, juices, whisky and beer",
+      "Evening Pearl River cruise",
+      "Shopping stop",
+      "Travel insurance up to 55 years of age",
+      "Airport taxes"
+    ],
+    "excerpt": "Visit Phase 1 of the 141st Canton Fair with FCTRIPS: 5 nights in Guangzhou and Hong Kong, Air India flights from Delhi, 5-star hotel, Indian dinners and daily transfers.",
+    "content": "The China Import and Export Fair, known as the Canton Fair, has been held in Guangzhou since 1957 and is China's largest comprehensive trade fair. Our group visits Phase 1 of the 141st session, 15 to 19 April 2027: electronics, household appliances, lighting, new energy, machinery, power equipment, hardware and tools, vehicles and spare parts. The tour flies from Delhi with Air India and includes three days at the fair, a 5-star hotel in Guangzhou city about 40 minutes from the exhibition centre, a Pearl River cruise, one night in Hong Kong and a dedicated FCTRIPS tour manager. Booking your own flights? Without airfare, the 4-night plan is ₹68,999 and the 5-night plan is ₹84,900 per person. Ask us about these plans, or about Phase 2 (23 to 27 April) and Phase 3 (1 to 5 May).",
+    "images": [
+      "/images/tradefairs/canton-fair-group-1.jpg",
+      "/images/tradefairs/canton-fair-group-2.jpg",
+      "/images/tradefairs/canton-fair-group-3.jpg"
+    ],
+    "durationNights": 5,
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "15-16 April: Delhi to Guangzhou via Hong Kong",
+        "description": "Fly from Delhi on 15 April with Air India AI-314 at 22:10 and land in Hong Kong at 06:15 on 16 April. Transfer by coach to Guangzhou and check in from 15:00. Indian dinner.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Dinner",
+        "highlights": [
+          "Air India AI-314, Delhi 22:10 to Hong Kong 06:15",
+          "Coach transfer to Guangzhou"
+        ]
+      },
+      {
+        "day": "Day 2",
+        "title": "17 April: Canton Fair, day 1",
+        "description": "After breakfast, travel by coach to the China Import and Export Fair Complex in Pazhou for your first day at the Canton Fair. Return to the hotel for an Indian dinner.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at the Canton Fair",
+          "Coach transfers to and from the fair"
+        ]
+      },
+      {
+        "day": "Day 3",
+        "title": "18 April: Canton Fair, day 2",
+        "description": "After breakfast, return to the Canton Fair for a second day of stands and supplier meetings. Indian dinner in the evening.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Full day at the Canton Fair",
+          "Coach transfers to and from the fair"
+        ]
+      },
+      {
+        "day": "Day 4",
+        "title": "19 April: Canton Fair and Pearl River cruise",
+        "description": "After breakfast, visit the Canton Fair on the last day of Phase 1. In the evening, take a cruise on the Pearl River, with an Indian dinner.",
+        "stay": "Accommodation in a 5-star premium property",
+        "meals": "Breakfast, Dinner",
+        "highlights": [
+          "Last day of Phase 1",
+          "Evening Pearl River cruise"
+        ]
+      },
+      {
+        "day": "Day 5",
+        "title": "20 April: Guangzhou to Hong Kong",
+        "description": "After breakfast, check out and transfer to Hong Kong for an overnight stay.",
+        "stay": "Accommodation in a 4-star premium property",
+        "meals": "Breakfast",
+        "highlights": [
+          "Transfer to Hong Kong",
+          "Overnight stay in Hong Kong"
+        ]
+      },
+      {
+        "day": "Day 6",
+        "title": "21 April: Flight home",
+        "description": "Fly from Hong Kong with Air India AI-315 at 08:15 and land in Delhi at 11:40.",
+        "highlights": [
+          "Air India AI-315, Hong Kong 08:15 to Delhi 11:40"
+        ]
+      }
+    ],
+    "exclusions": [
+      "5% GST and 2% TCS on the whole package",
+      "China sticker visa, if you choose it: ₹7,000 extra per person",
+      "Lunches and meals not listed under inclusions",
+      "Personal expenses such as minibar, laundry, phone calls, room service and shopping",
+      "Increases in airfare, airport taxes or fuel surcharge",
+      "Changes in foreign exchange rates",
+      "Visa rejection, re-application or documentation charges",
+      "Expenses caused by flight delays, cancellations, natural calamities or other events beyond our control",
+      "Travel insurance for passengers above 55 years",
+      "Porterage at airports and hotels",
+      "Tips for the driver, guide and tour manager (USD 25 per person)",
+      "Anything not listed under inclusions"
+    ],
+    "termsAndConditions": [
+      "A registration amount of ₹75,000 per person is required to confirm this package with flights, with the completed registration form and all documents. The registration fee is non-refundable.",
+      "Full payment is due at least 4 weeks before departure, before group tickets are issued. Late payment may lead to cancellation or a change of departure date.",
+      "If the selected hotel is unavailable, FCTRIPS may provide a comparable hotel of similar standard and category. Any price difference is payable by the client.",
+      "Group air tickets are non-refundable. Date changes are possible only before tickets are issued, subject to airline approval and any fare difference.",
+      "Seat or cabin upgrades can only be requested from the airline at the airport, subject to availability and extra charges.",
+      "Changes to a confirmed itinerary must be requested in writing.",
+      "The price is based on a minimum group of 25 adults travelling together. If the group is smaller, FCTRIPS may revise the price, services or departure arrangements.",
+      "Hotel check-in is at 15:00 and check-out at 12:00.",
+      "Any increase in foreign exchange rates that affects transport, hotels or land arrangements is payable by the client.",
+      "FCTRIPS is not responsible for expenses caused by flight delays, schedule changes, missed connections or cancellations. Unused services are not refunded.",
+      "FCTRIPS is not responsible for changes in the dates, venue or profile of a fair, or for its postponement or cancellation.",
+      "Single travellers may have to pay a single occupancy supplement if no room-sharing partner is available.",
+      "FCTRIPS only helps with visa applications and is not responsible for approvals, refusals or delays. Cancellation charges apply if a visa is refused.",
+      "Cancellation charges, in addition to the non-refundable registration fee: more than 45 days before departure, the booking amount per person; 45 to 31 days, 75% of the package cost; 30 days or less, 100% of the package cost.",
+      "Passengers are responsible for a valid passport, visa and travel documents.",
+      "FCTRIPS may amend these terms without prior notice."
+    ],
+    "stay": [
+      {
+        "name": "5-star premium property",
+        "rating": 5,
+        "address": "Guangzhou, China",
+        "roomType": "Twin"
+      }
+    ],
+    "seoTitle": "Canton Fair 2027 Tour Package from Delhi, Phase 1",
+    "seoDescription": "Canton Fair April 2027 package from Delhi: 5 nights, Air India flights, 5-star Guangzhou hotel, Indian dinners and daily fair transfers. From ₹1,28,499 per person.",
+    "occupancyPrice": {
+      "double": {
+        "listPrice": 128499,
+        "currency": "INR"
+      }
+    }
+  },
+  {
+    "title": "China Glass 2027",
+    "slug": "china-glass",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "China Glass",
+      "startsOn": "2027-05-24",
+      "endsOn": "2027-05-27",
+      "city": "Beijing",
+      "country": "China",
+      "venue": "China International Exhibition Center, Shunyi",
+      "region": "china",
+      "exhibitorsNote": "900+ exhibitors"
+    },
+    "price": {
+      "listPrice": 115000,
+      "currency": "INR",
+      "priceNote": "Starting price per person from India"
+    },
+    "featuredImage": "/images/tradefairs/china-glass.jpg",
+    "inclusions": [
+      "Return Flights",
+      "Hotel Stay",
+      "Visa Assistance",
+      "Fair Entry",
+      "Airport Transfers",
+      "Local Guide"
+    ]
+  },
+  {
+    "title": "Rubber Tech China 2027",
+    "slug": "rubber-tech-china",
+    "status": "draft",
+    "template": "expo",
+    "packageCategory": {
+      "name": "tradefair",
+      "grouping": "group"
+    },
+    "tradeFair": {
+      "fairName": "Rubber Tech China",
+      "startsOn": "2027-09-22",
+      "endsOn": "2027-09-24",
+      "city": "Shanghai",
+      "country": "China",
+      "venue": "Shanghai New International Expo Centre (SNIEC)",
+      "region": "china",
+      "exhibitorsNote": "1,000+ exhibitors"
+    },
+    "price": {
+      "listPrice": 115000,
+      "currency": "INR",
+      "priceNote": "Starting price per person from India"
+    },
+    "featuredImage": "/images/tradefairs/rubber-tech-china.jpg",
+    "inclusions": [
+      "Return Flights",
+      "Hotel Stay",
+      "Visa Assistance",
+      "Fair Entry",
+      "Airport Transfers",
+      "Local Guide"
+    ]
+  }
+]

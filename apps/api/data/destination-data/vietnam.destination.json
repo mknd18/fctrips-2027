@@ -1,0 +1,85 @@
+{
+    "name": "Vietnam",
+    "title": "Explore Vietnam – A Journey Through Scenic Landscapes, Timeless Culture & Street Food Heaven",
+    "excerpt": "Discover Vietnam’s charm – from emerald bays and ancient temples to vibrant cities and food stalls.",
+    "content": "Vietnam is a land of breathtaking contrasts, offering a perfect fusion of natural wonders, ancient heritage, and modern charm. With FCTRIPS - First Choice Trips, cruise the emerald waters of Halong Bay, walk the lantern-lit streets of Hoi An, and discover the imperial beauty of Hue. Embrace the energy of Hanoi’s Old Quarter and experience the fast-paced life of Ho Chi Minh City. From the terraced rice fields of Sapa to the Mekong Delta’s floating villages, every corner of Vietnam offers a unique adventure. Relish world-famous Vietnamese cuisine like Pho and Banh Mi, and interact with friendly locals. FCTRIPS crafts seamless Vietnam journeys, perfect for solo travelers, couples, families, and adventure seekers alike.",
+    "featuredImage": "/images/vietnam/vietnam-1.jpg",
+    "images": [
+        "/images/vietnam/vietnam-2.jpg",
+        "/images/vietnam/vietnam-3.jpg",
+        "/images/vietnam/vietnam-4.jpg"
+    ],
+    "currency": "VND",
+    "weather": "Tropical in the south and monsoonal in the north; varies by region and season",
+    "bestTimeToVisit": "March to May and September to November for pleasant weather across major regions",
+    "localLanguages": [
+        "Vietnamese",
+        "English"
+    ],
+    "localCuisine": [
+        "Pho (noodle soup)",
+        "Banh Mi (Vietnamese sandwich)",
+        "Goi Cuon (spring rolls)",
+        "Bun Cha (grilled pork with noodles)"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Halong Bay",
+            "description": "A UNESCO World Heritage Site known for limestone karsts, emerald waters, and luxury cruises."
+        },
+        {
+            "name": "Hanoi",
+            "description": "Vietnam’s capital, rich in history, bustling street life, and colonial architecture."
+        },
+        {
+            "name": "Hoi An",
+            "description": "An ancient town famed for lantern-lit streets, riverside charm, and preserved heritage."
+        },
+        {
+            "name": "Ho Chi Minh City",
+            "description": "A dynamic southern city blending history, skyscrapers, and vibrant nightlife."
+        },
+        {
+            "name": "Sapa",
+            "description": "A mountain retreat known for terraced rice fields, cool climate, and ethnic hill tribes."
+        }
+    ],
+    "timeDifference": "Vietnam is 1 hour and 30 minutes ahead of IST (GMT+7)",
+    "location": {
+        "country": "Vietnam",
+        "region": "Southeast Asia",
+        "city": "Hanoi",
+        "coordinates": [
+            105.8544,
+            21.0285
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Vietnam",
+        "list": [
+            "Comfortable walking shoes and light clothing",
+            "Raincoat or umbrella during monsoon season",
+            "Universal power adapter (Type A/C plugs)",
+            "Travel insurance and visa documents",
+            "Insect repellent and sunscreen"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indian travelers need a visa for Vietnam?",
+                    "ans": "Yes, Indian citizens need a tourist visa. FCTRIPS assists with visa arrangements upon booking."
+                },
+                {
+                    "ques": "Is Vietnam suitable for families and couples?",
+                    "ans": "Definitely. Vietnam offers something for every traveler — culture, nature, shopping, and relaxation."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Vietnam Tour Packages 2025 – Explore Halong Bay, Hoi An, Hanoi & Ho Chi Minh",
+    "seoDescription": "Plan your Vietnam holiday with FCTRIPS - First Choice Trips. Book budget-friendly packages to Halong Bay, Hanoi & more. Perfect for couples, families & food lovers from India."
+}

@@ -1,0 +1,128 @@
+{
+    "succcess": true,
+    "statusCode": 200,
+    "message": "Destinations fetched successfully",
+    "data": {
+        "_id": "683981fa0faa307b51a4d27d",
+        "name": "Georgia",
+        "title": "Explore the Beautiful Country of Georgia – Mountains, Culture & Coastal Charm",
+        "slug": "georgia",
+        "excerpt": "Discover the stunning landscapes, rich culture, and delicious cuisine of Georgia",
+        "content": "Georgia, nestled at the crossroads of Europe and Asia, is a breathtaking travel destination known for its diverse landscapes and deep cultural roots. At FCTRIPS - First Choice Trips, we bring you an immersive journey through Tbilisi’s historic streets, the serene beauty of the Caucasus Mountains, and the coastal allure of Batumi. Visit iconic landmarks like Ananuri Fortress, Prometheus Cave, and Martvili Canyon. Enjoy panoramic views from Gudauri Viewpoint and Gergeti Trinity Church. Dive into Georgia’s famous hospitality, dance traditions, and flavorful cuisine—featuring Khinkali, Khachapuri, and Churchkhela. Whether you're planning a romantic getaway, a family adventure, or a cultural expedition, FCTRIPS ensures a seamless and unforgettable travel experience in Georgia.",
+        "featuredImage": "/images/destinations/georgia.jpg",
+        "images": [
+            "/images/packages/georgia-5n6d-2.jpg",
+            "/images/packages/georgia-5n6d-3.jpg",
+            "/images/packages/georgia-5n6d-4.jpg"
+        ],
+        "currency": "USD",
+        "weather": "Mild climate with warm summers and cool winters; snowy in mountainous regions",
+        "bestTimeToVisit": "May to October for the most comfortable weather and scenic experiences",
+        "localLanguages": [
+            "Georgian",
+            "Russian",
+            "English"
+        ],
+        "localCuisine": [
+            "Khinkali (meat dumplings)",
+            "Khachapuri (cheese-filled bread)",
+            "Churchkhela (nutty grape snack)"
+        ],
+        "timeDifference": "India is 1 hour and 30 minutes ahead of Georgia",
+        "highlights": [],
+        "location": {
+            "country": "Georgia",
+            "region": "Caucasus",
+            "city": "Tbilisi",
+            "coordinates": [
+                41.7167,
+                44.7833
+            ]
+        },
+        "thingsToCarry": {
+            "title": "Essential Travel Checklist for Georgia",
+            "list": [
+                "Comfortable walking shoes",
+                "Layered clothing for changing climates",
+                "Universal travel adapter",
+                "Sunscreen and sunglasses",
+                "Travel insurance and ID documents"
+            ],
+            "_id": "683981fa0faa307b51a4d283"
+        },
+        "popularAttractions": [
+            {
+                "name": "Tbilisi Old Town",
+                "description": "Explore the historic heart of Tbilisi with its charming streets, ancient churches, and vibrant atmosphere.",
+                "_id": "683af020684fc1289fbd0a98"
+            },
+            {
+                "name": "Ananuri Fortress",
+                "description": "Visit this stunning fortress overlooking the Jinvali Reservoir, a perfect blend of history and natural beauty.",
+                "_id": "683af020684fc1289fbd0a99"
+            },
+            {
+                "name": "Prometheus Cave",
+                "description": "Discover the underground wonders of Georgia with its impressive stalactites and stalagmites.",
+                "_id": "683af020684fc1289fbd0a9a"
+            },
+            {
+                "name": "Gudauri Viewpoint",
+                "description": "Enjoy breathtaking panoramic views of the Caucasus Mountains from this scenic viewpoint.",
+                "_id": "683af020684fc1289fbd0a9b"
+            },
+            {
+                "name": "Batumi Boulevard",
+                "description": "Stroll along the picturesque Batumi Boulevard, lined with palm trees and modern architecture.",
+                "_id": "683af020684fc1289fbd0a9c"
+            }
+        ],
+        "faq": [
+            {
+                "title": "Visa Information",
+                "list": [
+                    {
+                        "ques": "Do I need a visa for Georgia?",
+                        "ans": "Many nationalities can enter Georgia visa-free for up to 1 year",
+                        "_id": "683981fa0faa307b51a4d285"
+                    }
+                ],
+                "_id": "683981fa0faa307b51a4d284"
+            }
+        ],
+        "status": "published",
+        "author": {
+            "_id": "68393de2441218720caedaff",
+            "fullname": "Mukesh Kumar",
+            "email": "mk.nd18@gmail.com"
+        },
+        "tags": [
+            {
+                "_id": "6839454e17c60e5fe53d935f",
+                "name": "Honeymoon",
+                "slug": "honeymoon"
+            },
+            {
+                "_id": "6839454917c60e5fe53d935b",
+                "name": "Romantic",
+                "slug": "romantic"
+            },
+            {
+                "_id": "6839452b17c60e5fe53d9353",
+                "name": "Beach",
+                "slug": "beach"
+            }
+        ],
+        "destinationType": "world",
+        "seoTitle": "Georgia Tour Packages 2025 – Explore Tbilisi, Kazbegi & Batumi | FCTRIPS - First Choice Trips",
+        "seoDescription": "Book your Georgia trip with FCTRIPS - First Choice Trips. Discover top attractions in Tbilisi, Batumi & the Caucasus Mountains. Visa info, travel tips, and must-see places for Indian travelers.",
+        "publishedAt": "2025-05-30T10:01:30.053Z",
+        "createdAt": "2025-05-30T10:01:30.053Z",
+        "updatedAt": "2025-05-31T12:03:44.923Z"
+    },
+    "request": {
+        "ip": "::1",
+        "method": "GET",
+        "url": "/api/v1/destination/683981fa0faa307b51a4d27d"
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "name": "Malaysia",
+    "title": "Discover Malaysia – A Cultural Mosaic of Rainforests, Islands & Skyscrapers",
+    "excerpt": "Uncover the magic of Malaysia with FCTRIPS – where heritage, nature, and modern life blend into unforgettable journeys.",
+    "content": "Malaysia is an enchanting mix of ancient traditions and contemporary wonders. With FCTRIPS - First Choice Trips, journey through the bustling capital Kuala Lumpur, where iconic landmarks like the Petronas Twin Towers and vibrant street markets await. Relax on the white-sand beaches of Langkawi, explore the UNESCO-listed George Town in Penang, and venture into the lush rainforests of Borneo. Experience the diverse culture through its cuisine – a flavorful blend of Malay, Chinese, and Indian influences. From tropical islands and highland retreats to theme parks and cultural villages, Malaysia offers something for every traveler. FCTRIPS ensures a seamless Malaysian getaway with tailored tours, hotel bookings, and visa assistance.",
+    "featuredImage": "/images/malaysia/malaysia-1.jpg",
+    "images": [
+        "/images/malaysia/malaysia-2.jpg",
+        "/images/malaysia/malaysia-3.jpg",
+        "/images/malaysia/malaysia-4.jpg"
+    ],
+    "currency": "MYR",
+    "weather": "Hot and humid year-round; heavy rain during monsoon seasons",
+    "bestTimeToVisit": "March to October for dry weather and island activities",
+    "localLanguages": [
+        "Malay",
+        "English",
+        "Mandarin",
+        "Tamil"
+    ],
+    "localCuisine": [
+        "Nasi Lemak",
+        "Char Kway Teow",
+        "Satay",
+        "Laksa",
+        "Roti Canai"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Kuala Lumpur",
+            "description": "The vibrant capital city featuring Petronas Towers, shopping malls, and cultural neighborhoods like Bukit Bintang and Chinatown."
+        },
+        {
+            "name": "Langkawi",
+            "description": "A tropical island paradise known for its beaches, duty-free shopping, and the Langkawi Sky Bridge."
+        },
+        {
+            "name": "Penang",
+            "description": "Famous for its street food, colonial architecture, and George Town’s UNESCO World Heritage Site."
+        },
+        {
+            "name": "Cameron Highlands",
+            "description": "A cool retreat with tea plantations, strawberry farms, and scenic mountain landscapes."
+        },
+        {
+            "name": "Batu Caves",
+            "description": "A popular Hindu shrine near Kuala Lumpur set in a series of limestone caves with a giant Murugan statue."
+        }
+    ],
+    "timeDifference": "Malaysia is 2 hours and 30 minutes ahead of IST (GMT+8)",
+    "location": {
+        "country": "Malaysia",
+        "region": "Southeast Asia",
+        "city": "Kuala Lumpur",
+        "coordinates": [
+            101.6869,
+            3.1390
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Malaysia",
+        "list": [
+            "Light and breathable clothing",
+            "Umbrella or raincoat (for tropical rain)",
+            "Power adapter (Type G plug)",
+            "Valid passport and travel documents",
+            "Travel insurance and photocopies"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indian travelers need a visa for Malaysia?",
+                    "ans": "Yes, Indian citizens require an eVisa or eNTRI to enter Malaysia. FCTRIPS assists in fast visa processing."
+                },
+                {
+                    "ques": "Is Malaysia family and honeymoon friendly?",
+                    "ans": "Definitely! With beaches, mountains, and city adventures, Malaysia suits both family holidays and romantic getaways."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Malaysia Tour Packages 2025 – Kuala Lumpur, Langkawi, Penang & More",
+    "seoDescription": "Book your Malaysia trip with FCTRIPS. Visit Kuala Lumpur, Langkawi, Penang & more. Best packages for couples, families & honeymooners from India."
+}

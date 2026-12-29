@@ -1,0 +1,87 @@
+{
+    "name": "Mauritius",
+    "title": "Explore Mauritius – A Paradise of Turquoise Lagoons, White Sands & Island Luxury",
+    "excerpt": "Dive into the dreamy island life of Mauritius with FCTRIPS – where tropical elegance meets thrilling adventures.",
+    "content": "Mauritius, a sparkling jewel in the Indian Ocean, is renowned for its pristine beaches, volcanic landscapes, and luxurious resorts. With FCTRIPS - First Choice Trips, discover the vibrant culture of Port Louis, the calm of Chamarel’s colored earth, and the beauty of Le Morne peninsula. Enjoy catamaran cruises, dolphin watching, and water sports in the crystal-clear lagoons. Indulge in a fusion of Indian, French, and Creole cuisines, and relax at world-class beach resorts. Whether it’s a romantic honeymoon, a family escape, or a leisure-filled getaway, FCTRIPS ensures a hassle-free and memorable Mauritius experience tailored just for you.",
+    "featuredImage": "/images/mauritius/mauritius-1.jpg",
+    "images": [
+        "/images/mauritius/mauritius-2.jpg",
+        "/images/mauritius/mauritius-3.jpg",
+        "/images/mauritius/mauritius-4.jpg"
+    ],
+    "currency": "MUR",
+    "weather": "Tropical climate; warm, sunny, with mild winters and moderate rainfall",
+    "bestTimeToVisit": "May to December for cooler, dry, and pleasant beach weather",
+    "localLanguages": [
+        "English",
+        "French",
+        "Mauritian Creole"
+    ],
+    "localCuisine": [
+        "Dholl Puri",
+        "Fish Vindaye",
+        "Octopus Curry",
+        "Gâteau Piment",
+        "Creole Rougaille"
+    ],
+    "popularAttractions": [
+        {
+            "name": "Le Morne Brabant",
+            "description": "A UNESCO World Heritage Site offering scenic views and rich history, ideal for hiking and photography."
+        },
+        {
+            "name": "Chamarel Seven Colored Earth",
+            "description": "A natural wonder with multicolored sand dunes surrounded by lush tropical forest and waterfalls."
+        },
+        {
+            "name": "Île aux Cerfs",
+            "description": "A private island known for water sports, beaches, golf, and luxury relaxation by the turquoise lagoon."
+        },
+        {
+            "name": "Port Louis",
+            "description": "The lively capital featuring colonial architecture, Caudan Waterfront, and Central Market shopping."
+        },
+        {
+            "name": "Black River Gorges National Park",
+            "description": "A nature reserve offering waterfalls, hiking trails, and native flora and fauna in a rainforest setting."
+        }
+    ],
+    "timeDifference": "Mauritius is 1 hour and 30 minutes ahead of IST (GMT+4)",
+    "location": {
+        "country": "Mauritius",
+        "region": "Indian Ocean",
+        "city": "Port Louis",
+        "coordinates": [
+            57.4977,
+            -20.1609
+        ]
+    },
+    "thingsToCarry": {
+        "title": "Essential Travel Checklist for Mauritius",
+        "list": [
+            "Beachwear and light summer clothing",
+            "Reef-safe sunscreen and sunglasses",
+            "Power adapter (Type C/G plugs)",
+            "Passport with at least 6 months validity",
+            "Travel insurance and resort confirmations"
+        ]
+    },
+    "faq": [
+        {
+            "title": "Travel Information",
+            "list": [
+                {
+                    "ques": "Do Indian travelers need a visa for Mauritius?",
+                    "ans": "No, Indian passport holders get visa-free entry for up to 60 days. A return ticket and hotel booking are required."
+                },
+                {
+                    "ques": "Is Mauritius ideal for honeymoons?",
+                    "ans": "Absolutely! Its luxurious resorts, romantic beaches, and scenic sunsets make it a perfect honeymoon destination."
+                }
+            ]
+        }
+    ],
+    "destinationType": "world",
+    "seoTitle": "Mauritius Tour Packages 2025 – Beach Holidays, Honeymoon & Family Escapes",
+    "seoDescription": "Plan your Mauritius trip with FCTRIPS. Visit Le Morne, Île aux Cerfs & more. Affordable Mauritius packages for couples, honeymooners & families from India."
+}

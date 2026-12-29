@@ -1,0 +1,6 @@
+{
+  "sign-china-dpes-guangzhou": "6b2f58ac4d4ef583aedf3232",
+  "appp-expo": "6b2f58ad4d4ef583aedf323d",
+  "cac-china": "6b2f58ad4d4ef583aedf3244",
+  "canton-fair": "6b2f58ad4d4ef583aedf3246"
+}

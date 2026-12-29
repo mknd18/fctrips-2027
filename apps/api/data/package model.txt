@@ -1,0 +1,29 @@
+package model
+
+/* package types
+	india
+	world
+	tradefair
+	
+	holiday
+	group
+	business
+	leisure
+	romantic
+	educational
+/*
+
+business
+leisure
+educational
+romantic
+family
+honeymoon
+adventure
+cruise
+family
+honeymoon
+adventure
+cruise
+
+

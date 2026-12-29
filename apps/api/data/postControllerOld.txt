@@ -1,0 +1,640 @@
+import { NextFunction, Request, Response } from "express";
+import { asyncHandler } from "../utils/asyncHandler";
+import httpResponse from "../utils/httpResponse";
+import Post from "../models/post.model";
+import { IRelatedPostsBody } from "../types/BlogTypes";
+import {
+  validateJoiSchema,
+  validateRelatedPostsBody,
+} from "../services/validation.service";
+import AppError from "../utils/appError";
+import responseMessages from "../constants/responseMessages";
+// import logger from "../config/logger";
+import { AuthenticatedRequest } from "../middlewares/auth.middleware";
+
+import {
+  CreatePostDto,
+  UpdatePostDto,
+  createPostSchema,
+  updatePostSchema,
+  PostResponse,
+  PostPaginatedResponse,
+} from "../dto/post.dto";
+import { ObjectId } from "mongodb";
+import Tag from "../models/tag.model";
+import Category from "../models/category.model";
+//import User from "../models/user.model";
+import { EPostStatus, EUserRole } from "../constants/application";
+import mongoose from "mongoose";
+
+// Type guards for populated data
+const isPopulatedAuthor = (
+  author: unknown,
+): author is { _id: ObjectId; fullname: string; email: string } => {
+  return (
+    author !== null &&
+    typeof author === "object" &&
+    "_id" in author &&
+    "fullname" in author &&
+    "email" in author
+  );
+};
+
+// Type guard for populated categories/tags
+const isPopulatedArray = (
+  items: unknown[],
+): items is Array<{ _id: ObjectId; name: string; slug: string }> => {
+  return (
+    Array.isArray(items) &&
+    items.length > 0 &&
+    typeof items[0] === "object" &&
+    items[0] !== null &&
+    "_id" in items[0] &&
+    "name" in items[0] &&
+    "slug" in items[0]
+  );
+};
+
+interface IRelatedPostsRequest extends Request {
+  body: IRelatedPostsBody;
+}
+
+export default {
+  /**
+   * Create a new post
+   */
+  createPost: asyncHandler(
+    async (req: AuthenticatedRequest, res: Response, next: NextFunction) => {
+      // Validate request body
+      const { error, value } = createPostSchema.validate(req.body, {
+        abortEarly: false,
+      });
+
+      if (error) {
+        const errors = error.details.map((err) => ({
+          field: err.path.join("."),
+          message: err.message,
+        }));
+
+        return next(
+          new AppError(responseMessages.VALIDATION_ERROR, 400, true, errors),
+        );
+      }
+
+      // Get author from authenticated user
+      if (!req.user) {
+        throw new AppError(responseMessages.UNAUTHORIZED_ACCESS, 401);
+      }
+
+      // Prepare post data
+      const createPostDto: CreatePostDto = {
+        ...value,
+        author: new mongoose.Types.ObjectId(req.user.id),
+        status:
+          req.user.role === EUserRole.ADMIN ? value.status : EPostStatus.DRAFT,
+      };
+
+      // Validate categories
+      if (createPostDto.categories?.length) {
+        const count = await Category.countDocuments({
+          _id: { $in: createPostDto.categories },
+        });
+        if (count !== createPostDto.categories.length) {
+          throw new AppError(responseMessages.INVALID_CATEGORY_ID, 400);
+        }
+      }
+
+      // Validate tags
+      if (createPostDto.tags?.length) {
+        const count = await Tag.countDocuments({
+          _id: { $in: createPostDto.tags },
+          isDeleted: false,
+        });
+        if (count !== createPostDto.tags.length) {
+          throw new AppError(responseMessages.INVALID_TAG_ID, 400);
+        }
+      }
+
+      // Create post
+      const post = await Post.create(createPostDto);
+
+      // Populate the created post
+      const populatedPost = await Post.findById(post._id)
+        .populate("author", "fullname email")
+        .populate("categories", "name slug")
+        .populate("tags", "name slug")
+        .lean();
+
+      if (!populatedPost) {
+        throw new AppError(responseMessages.SOMETHING_WENT_WRONG, 500);
+      }
+
+      // Build response with proper typing
+      const response: PostResponse = {
+        _id: populatedPost._id as ObjectId,
+        title: populatedPost.title,
+        slug: populatedPost.slug,
+        excerpt: populatedPost.excerpt,
+        content: populatedPost.content,
+        featuredImage: populatedPost.featuredImage,
+        status: populatedPost.status,
+        author: isPopulatedAuthor(populatedPost.author)
+          ? {
+              _id: populatedPost.author._id,
+              fullname: populatedPost.author.fullname,
+              email: populatedPost.author.email,
+            }
+          : (populatedPost.author as ObjectId),
+
+        categories: isPopulatedArray(populatedPost.categories ?? [])
+          ? (
+              populatedPost.categories as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((cat) => ({
+              _id: cat._id,
+              name: cat.name,
+              slug: cat.slug,
+            }))
+          : (populatedPost.categories ?? []).map((id) => id as ObjectId),
+
+        tags: isPopulatedArray(populatedPost.tags ?? [])
+          ? (
+              populatedPost.tags as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((tag) => ({
+              _id: tag._id,
+              name: tag.name,
+              slug: tag.slug,
+            }))
+          : (populatedPost.tags ?? []).map((id) => id as ObjectId),
+
+        meta: {
+          views: populatedPost.meta.views,
+          likes: populatedPost.meta.likes,
+          shares: populatedPost.meta.shares,
+          readingTime: populatedPost.meta.readingTime,
+        },
+        seoTitle: populatedPost.seoTitle,
+        seoDescription: populatedPost.seoDescription,
+        isFeatured: populatedPost.isFeatured,
+        publishedAt: populatedPost.publishedAt,
+        createdAt: populatedPost.createdAt,
+        updatedAt: populatedPost.updatedAt,
+      };
+
+      return httpResponse(
+        req,
+        res,
+        201,
+        responseMessages.POST_CREATED || "Post created successfully",
+        response,
+      );
+    },
+  ),
+  /**
+   * Get recent published posts
+   */
+  getRecentPosts: asyncHandler(
+    async (req: Request, res: Response, _next: NextFunction) => {
+      const posts = await Post.find({ status: EPostStatus.PUBLISHED })
+        .sort({ publishedAt: -1 })
+        .limit(5)
+        .populate("author", "fullname avatar")
+        .populate("categories", "name slug")
+        .populate("tags", "name slug")
+        .select("title slug excerpt meta featuredImage publishedAt")
+        .lean();
+
+      return httpResponse(req, res, 200, "Recent posts fetched", posts);
+    },
+  ),
+  /**
+   * Get related posts
+   */
+  getRelatedPosts: asyncHandler(
+    async (req: Request, res: Response, next: NextFunction) => {
+      // Validate and parse body
+      const { body } = req as IRelatedPostsRequest;
+      const { error, value } = validateJoiSchema<IRelatedPostsBody>(
+        validateRelatedPostsBody,
+        body,
+      );
+
+      if (error) throw new AppError(responseMessages.INVALID_INPUT, 400);
+
+      const { postId, limit = 5 } = value;
+
+      if (!postId || !ObjectId.isValid(postId)) {
+        return next(new AppError("Invalid Post id", 400));
+      }
+
+      // Find Current Post
+      const currentPost = await Post.findById(postId)
+        .select("categories tags")
+        .lean();
+
+      if (!currentPost) {
+        return next(new AppError(responseMessages.NOT_FOUND("Post"), 404));
+      }
+
+      const posts = await Post.find({
+        _id: { $ne: new mongoose.Types.ObjectId(postId) },
+        status: EPostStatus.PUBLISHED,
+        $or: [
+          { categories: { $in: currentPost.categories } },
+          { tags: { $in: currentPost.tags } },
+        ],
+      })
+        .sort({ publishedAt: -1 })
+        .limit(Number(limit))
+        .populate("author", "fullname role")
+        .select("title slug excerpt featuredImage publishedAt")
+        .lean();
+
+      return httpResponse(req, res, 200, "Related posts fetched", posts);
+    },
+  ),
+  /**
+   * Get post by slug
+   */
+  getPostBySlug: asyncHandler(
+    async (req: Request, res: Response, _next: NextFunction) => {
+      const { slug } = req.params;
+
+      if (!slug) {
+        throw new AppError("Invalid Slug", 400);
+      }
+
+      // Find Post By Slug
+      const post = await Post.findOneAndUpdate(
+        { slug, status: EPostStatus.PUBLISHED },
+        { $inc: { "meta.views": 1 } },
+        { new: true },
+      )
+        .populate("author", "fullname role")
+        .populate("categories", "name slug")
+        .populate("tags", "name slug")
+        .lean();
+
+      if (!post) {
+        throw new AppError(responseMessages.NOT_FOUND("Post"), 404);
+      }
+
+      httpResponse(
+        req,
+        res,
+        200,
+        `Post with slug (${slug}) fetched successfully`,
+        post,
+      );
+    },
+  ),
+  /**
+   * Get paginated posts
+   */
+  getPaginatedPosts: asyncHandler(
+    async (req: Request, res: Response, _next: NextFunction) => {
+      const { cursor, limit = 10 } = req.query;
+      const parsedLimit = Math.min(Number(limit), 50); // Limit to max 50 per request
+
+      const query: {
+        status: EPostStatus;
+        publishedAt?: { $lt: Date } | undefined;
+      } = {
+        status: EPostStatus.PUBLISHED,
+      };
+      if (cursor) {
+        query.publishedAt = { $lt: new Date(cursor as string) };
+      }
+
+      const posts = await Post.find(query)
+        .sort({ publishedAt: -1 })
+        .limit(parsedLimit + 1) // Fetch one extra to check for more
+        .populate("author", "fullname role")
+        .populate("categories", "name slug")
+        .select("title slug excerpt featuredImage meta publishedAt")
+        .lean();
+
+      const hasMore = posts.length > parsedLimit;
+      const result = hasMore ? posts.slice(0, -1) : posts;
+      const nextCursor = hasMore
+        ? result[result.length - 1]?.publishedAt?.toISOString()
+        : null;
+
+      const response = {
+        result,
+        pagination: {
+          total: await Post.countDocuments(query),
+          page: 1, // Simple cursor-based pagination doesn't track pages
+          limit: parsedLimit,
+          totalPages: 0, // Not applicable for cursor-based pagination
+        },
+        nextCursor,
+        hasMore,
+      } as unknown as PostPaginatedResponse;
+
+      return httpResponse(
+        req,
+        res,
+        200,
+        "Posts fetched successfully",
+        response,
+      );
+    },
+  ),
+  /**
+   * Get post by ID
+   */
+  getPostById: asyncHandler(
+    async (req: Request, res: Response, next: NextFunction) => {
+      const { id } = req.params;
+
+      if (!ObjectId.isValid(id)) {
+        return next(new AppError("Invalid Post id", 400));
+      }
+
+      const post = await Post.findOne({
+        _id: new mongoose.Types.ObjectId(id),
+        isDeleted: false,
+      })
+        .populate("author", "fullname email")
+        .populate("categories", "name slug")
+        .populate("tags", "name slug")
+        .lean();
+
+      if (!post) {
+        return next(new AppError(responseMessages.NOT_FOUND("Post"), 404));
+      }
+
+      // Increment view count
+      await Post.updateOne({ _id: post._id }, { $inc: { "meta.views": 1 } });
+
+      const response: PostResponse = {
+        _id: post._id,
+        title: post.title,
+        slug: post.slug,
+        excerpt: post.excerpt,
+        content: post.content,
+        featuredImage: post.featuredImage,
+        status: post.status,
+        author: isPopulatedAuthor(post.author)
+          ? {
+              _id: post.author._id,
+              fullname: post.author.fullname,
+              email: post.author.email,
+            }
+          : (post.author as ObjectId),
+
+        categories: isPopulatedArray(post.categories)
+          ? (
+              post.categories as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((cat) => ({
+              _id: cat._id,
+              name: cat.name,
+              slug: cat.slug,
+            }))
+          : (post.categories ?? []).map((id) => id as ObjectId),
+
+        tags: isPopulatedArray(post.tags)
+          ? (
+              post.tags as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((tag) => ({
+              _id: tag._id,
+              name: tag.name,
+              slug: tag.slug,
+            }))
+          : (post.tags ?? []).map((id) => id as ObjectId),
+        meta: post.meta,
+        seoTitle: post.seoTitle,
+        seoDescription: post.seoDescription,
+        isFeatured: post.isFeatured,
+        publishedAt: post.publishedAt,
+        createdAt: post.createdAt,
+        updatedAt: post.updatedAt,
+      };
+
+      return httpResponse(
+        req,
+        res,
+        200,
+        responseMessages.POST_FETCHED,
+        response,
+      );
+    },
+  ),
+  /**
+   * Update a post
+   */
+  updatePost: asyncHandler(
+    async (req: AuthenticatedRequest, res: Response, next: NextFunction) => {
+      const { id } = req.params;
+
+      if (!ObjectId.isValid(id)) {
+        return next(new AppError("Invalid Post id", 400));
+      }
+
+      // Validate request body
+      const { error, value } = updatePostSchema.validate(req.body, {
+        abortEarly: false,
+      });
+
+      if (error) {
+        const errors = error.details.map((err) => ({
+          field: err.path.join("."),
+          message: err.message,
+        }));
+        // console.log("validation error", errors);
+
+        return next(
+          new AppError(responseMessages.VALIDATION_ERROR, 400, true, errors),
+        );
+      }
+
+      const updatePostDto: UpdatePostDto = value;
+
+      // Check if post exists and belongs to user (or user is admin)
+      const post = await Post.findOne({
+        _id: new mongoose.Types.ObjectId(id),
+        isDeleted: false,
+      });
+
+      if (!post) {
+        return next(new AppError(responseMessages.NOT_FOUND("Post"), 404));
+      }
+
+      // Authorization check
+      if (
+        req.user?.role !== EUserRole.ADMIN &&
+        post.author.toString() !== req.user?.id
+      ) {
+        return next(new AppError("Access Denied", 403));
+      }
+
+      // Validate categories if provided
+      if (updatePostDto.categories?.length) {
+        const categories = updatePostDto.categories.map(
+          (id) => new mongoose.Types.ObjectId(id),
+        );
+        const validCategories = await Category.countDocuments({
+          _id: { $in: categories },
+        });
+
+        if (validCategories !== categories.length) {
+          return next(new AppError(responseMessages.INVALID_CATEGORY_ID, 400));
+        }
+        updatePostDto.categories = categories;
+      }
+
+      // Validate tags if provided
+      if (updatePostDto.tags?.length) {
+        const tags = updatePostDto.tags.map(
+          (id) => new mongoose.Types.ObjectId(id),
+        );
+        const validTags = await Tag.countDocuments({
+          _id: { $in: tags },
+          isDeleted: false,
+        });
+
+        if (validTags !== tags.length) {
+          return next(new AppError(responseMessages.INVALID_TAG_ID, 400));
+        }
+        updatePostDto.tags = tags;
+      }
+
+      // Update post
+      const updatedPost = await Post.findByIdAndUpdate(id, updatePostDto, {
+        new: true,
+      })
+        .populate("author", "fullname email")
+        .populate("categories", "name slug")
+        .populate("tags", "name slug")
+        .lean();
+
+      if (!updatedPost) {
+        return next(new AppError(responseMessages.SOMETHING_WENT_WRONG, 500));
+      }
+
+      const response: PostResponse = {
+        _id: updatedPost._id,
+        title: updatedPost.title,
+        slug: updatedPost.slug,
+        excerpt: updatedPost.excerpt,
+        content: updatedPost.content,
+        featuredImage: updatedPost.featuredImage,
+        status: updatedPost.status,
+        author: isPopulatedAuthor(updatedPost.author)
+          ? {
+              _id: updatedPost.author._id,
+              fullname: updatedPost.author.fullname,
+              email: updatedPost.author.email,
+            }
+          : (updatedPost.author as ObjectId),
+        categories: isPopulatedArray(updatedPost.categories)
+          ? (
+              updatedPost.categories as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((cat) => ({
+              _id: cat._id,
+              name: cat.name,
+              slug: cat.slug,
+            }))
+          : (updatedPost.categories ?? []).map((id) => id as ObjectId),
+        tags: isPopulatedArray(updatedPost.tags)
+          ? (
+              updatedPost.tags as unknown as Array<{
+                _id: ObjectId;
+                name: string;
+                slug: string;
+              }>
+            ).map((tag) => ({
+              _id: tag._id,
+              name: tag.name,
+              slug: tag.slug,
+            }))
+          : (updatedPost.tags ?? []).map((id) => id as ObjectId),
+        meta: updatedPost.meta,
+        seoTitle: updatedPost.seoTitle,
+        seoDescription: updatedPost.seoDescription,
+        isFeatured: updatedPost.isFeatured,
+        publishedAt: updatedPost.publishedAt,
+        createdAt: updatedPost.createdAt,
+        updatedAt: updatedPost.updatedAt,
+      };
+
+      return httpResponse(
+        req,
+        res,
+        200,
+        responseMessages.POST_UPDATED,
+        response,
+      );
+    },
+  ),
+
+  /**
+   * Delete a post (soft delete)
+   */
+  deletePost: asyncHandler(
+    async (req: AuthenticatedRequest, res: Response, next: NextFunction) => {
+      const { id } = req.params;
+
+      if (!ObjectId.isValid(id)) {
+        return next(new AppError("Invalid post id", 400));
+      }
+
+      // Check if post exists and belongs to user (or user is admin)
+      const post = await Post.findOne({
+        _id: new mongoose.Types.ObjectId(id),
+        isDeleted: false,
+      });
+
+      if (!post) {
+        return next(new AppError(responseMessages.NOT_FOUND("Post"), 404));
+      }
+
+      // Authorization check
+      if (
+        req.user?.role !== EUserRole.ADMIN &&
+        post.author.toString() !== req.user?.id
+      ) {
+        return next(new AppError("Access Denied", 403));
+      }
+
+      // Perform soft delete
+      const deletedPost = await Post.findByIdAndUpdate(
+        id,
+        {
+          isDeleted: true,
+          deletedAt: new Date(),
+          status: EPostStatus.ARCHIVED, // Optionally change status
+        },
+        { new: true },
+      );
+
+      if (!deletedPost) {
+        return next(new AppError(responseMessages.SOMETHING_WENT_WRONG, 500));
+      }
+
+      return httpResponse(req, res, 200, responseMessages.POST_DELETED, {
+        _id: deletedPost._id,
+      });
+    },
+  ),
+};

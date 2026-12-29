@@ -1,0 +1,312 @@
+export enum ApplicationEnvironment {
+  "DEVELOPMENT" = "development",
+  "PRODUCTION" = "production",
+}
+
+export enum QueueNames {
+  "EMAIL_QUEUE" = "emailQueue",
+}
+
+// User Roles
+export enum EUserRole {
+  ADMIN = "admin",
+  MANAGER = "manager",
+  EDITOR = "editor",
+  WORKER = "worker",
+  USER = "user",
+}
+
+// Status
+export enum EStatus {
+  DRAFT = "draft",
+  PUBLISHED = "published",
+  ARCHIVED = "archived",
+}
+
+// Destination Types
+export enum EDestinationType {
+  WORLD = "world",
+  INDIA = "india",
+}
+
+// Package Labels
+export enum ELabel {
+  TRENDING = "trending",
+  NEW = "new",
+  HOT = "hot",
+}
+
+export enum ERoomType {
+  SINGLE = "Single",
+  DOUBLE = "Double",
+  TWIN = "Twin",
+  APPARTMENT = "Appartment",
+  KING = "King",
+  QUEEN = "Queen",
+  STUDIO = "Studio",
+  SUITE = "Suite",
+  MINI_SUITE = "Mini Suite",
+  PRESIDENT_SUITE = "President Suite",
+  VILLA = "Villa",
+  BUNGALOW = "Bungalow",
+  TRIPLE = "Triple",
+  QUAD = "Quad",
+  TENTED = "Tented",
+}
+
+// Package Category Names
+export enum EPackageCategoryNames {
+  CORPORATE = "corporate",
+  TRADEFAIR = "tradefair",
+  LEISURE = "leisure",
+  EDUCATIONAL = "educational",
+}
+
+// Regions used to filter trade fairs
+export enum ETradeFairRegion {
+  CHINA = "china",
+  EUROPE = "europe",
+  ARAB = "arab",
+  ISRAEL = "israel",
+  AMERICA = "america",
+  GLOBAL = "global",
+}
+
+// Package Grouping
+export enum EPackageCategoryGroup {
+  INDIVIDUAL = "individual",
+  GROUP = "group",
+  FIXED_DEPARTURE = "fixed departure",
+}
+
+// Package Offer
+export enum EOfferName {
+  EARLY_BIRD = "early bird",
+  LIMITED_TIME = "limited time",
+  LIMITED_QUANTITY = "limited quantity",
+  SEASONAL = "seasonal",
+}
+
+// Currencies
+export enum ECurrency {
+  INR = "INR",
+  USD = "USD",
+  EUR = "EUR",
+  AED = "AED",
+  BTN = "BTN",
+  THB = "THB",
+  IDR = "IDR",
+  JPY = "JPY",
+  LKR = "LKR",
+  VND = "VND",
+  MVR = "MVR",
+  CNY = "CNY",
+  SGD = "SGD",
+  MYR = "MYR",
+  MUR = "MUR",
+}
+
+// Categories
+export enum ECategory {
+  POST = "post",
+  INDIA = "india",
+  WORLD = "world",
+  TRADEFAIR = "tradefair",
+  PACKAGE = "package",
+}
+
+// Tag Types
+export enum ETagType {
+  POST = "post",
+  PACKAGE = "package",
+  PAGE = "page",
+}
+
+// Template
+export enum ETemplate {
+  DEFAULT = "default",
+  EXPO = "expo",
+  FD = "fd",
+}
+
+// Icons name
+export enum EIcon {
+  MEAL = "meal",
+  TAXI = "taxi",
+  ARRIVAL = "arrival",
+}
+
+// Lead Source
+export enum ELeadSource {
+  WEBSITE_LEAD_FORM = "website_lead_form",
+  WEBSITE_CONTACT_FORM = "website_contact_form",
+  WEBSITE_CHAT = "website_chat",
+  MOBILE = "mobile",
+  EMAIL = "email",
+  CALL = "call",
+  REFERENCE = "reference",
+  TEXT_MESSAGE = "text_message",
+  WHATSAPP = "whatsapp",
+  API = "api",
+  OFFICE_VISIT = "office visit",
+  SOCIAL_MEDIA_FORM = "social_media_form",
+  SOCIAL_MEDIA_MESSAGE = "social_media_message",
+  SOCIAL_MEDIA_COMMENT = "social_media_comment",
+  OTHER = "other",
+}
+
+export enum ELeadStatus {
+  NEW = "new",
+  OPEN = "open",
+  CONTACTED = "contacted",
+  QUALIFIED = "qualified",
+  PROPOSAL_SENT = "proposal_sent",
+  NEGOTIATION = "negotiation",
+  FOLLOW_UP = "follow_up",
+  ON_HOLD = "on_hold",
+  CONVERTED = "converted",
+  REJECTED = "rejected",
+  ARCHIVED = "archived",
+  PENDING = "pending",
+  ASSIGNED = "assigned",
+  GARBAGE = "garbage",
+  MISSED = "missed",
+  LOST = "lost",
+  COMPLETED = "completed",
+  CANCELLED = "cancelled",
+}
+
+export enum ELeadAction {
+  CREATED = "created",
+  NOTE_ADDED = "note_added",
+  UPDATED = "updated",
+  DELETED = "deleted",
+  STATUS_CHANGED = "status_changed",
+}
+
+export enum ELeadPriority {
+  LOW = "low",
+  MEDIUM = "medium",
+  HIGH = "high",
+  URGENT = "urgent",
+  CRITICAL = "critical",
+}
+
+export const PaginationConfig = {
+  MAX_POSTS_PER_PAGE: 50,
+  DEFAULT_PAGE_LIMIT: 10,
+  RELATED_POSTS_LIMIT: 5,
+  RECENT_POSTS_LIMIT: 3,
+};
+
+// Logging Key Event Names
+export enum LogEventsKey {
+  // Server Events
+  SERVER_STARTED = "SERVER_STARTED",
+  SERVER_FAILED_TO_START = "SERVER_FAILED_TO_START",
+  SERVER_SHUTDOWN = "SERVER_SHUTDOWN",
+  SERVER_ERROR = "SERVER_ERROR",
+  SERVER_OVERLOADED = "SERVER_OVERLOADED",
+  SERVER_MEMORY_ISSUE = "SERVER_MEMORY_ISSUE",
+  SERVER_NETWORK_ERROR = "SERVER_NETWORK_ERROR",
+
+  // Process Events
+  PROCESS_SIGNAL_RECEIVED = "PROCESS_SIGNAL_RECEIVED",
+  PROCESS_UNCAUGHT_EXCEPTION = "PROCESS_UNCAUGHT_EXCEPTION",
+  PROCESS_UNHANDLED_REJECTION = "PROCESS_UNHANDLED_REJECTION",
+  PROCESS_WARNING = "PROCESS_WARNING",
+
+  // Database Events
+  DATABASE_CONNECTED = "DATABASE_CONNECTED",
+  DATABASE_RECONNECTED = "DATABASE_RECONNECTED",
+  DATABASE_DISCONNECTING = "DATABASE_DISCONNECTING",
+  DATABASE_DISCONNECTED = "DATABASE_DISCONNECTED",
+  DATABASE_DISCONNECTION_FAILED = "DATABASE_DISCONNECTION_FAILED",
+  DATABASE_CONNECTION_FAILED = "DATABASE_CONNECTION_FAILED",
+  DATABASE_CONNECTION_ERROR = "DATABASE_CONNECTION_ERROR",
+  DATABASE_CONNECTION_TIMEOUT = "DATABASE_CONNECTION_TIMEOUT",
+  DATABASE_READY = "DATABASE_READY",
+  DATABASE_QUERY_SUCCESS = "DATABASE_QUERY_SUCCESS",
+  DATABASE_QUERY_FAILED = "DATABASE_QUERY_FAILED",
+  DATABASE_TRANSACTION_STARTED = "DATABASE_TRANSACTION_STARTED",
+  DATABASE_TRANSACTION_COMMITTED = "DATABASE_TRANSACTION_COMMITTED",
+  DATABASE_TRANSACTION_ROLLED_BACK = "DATABASE_TRANSACTION_ROLLED_BACK",
+  DATABASE_MIGRATION_FAILED = "DATABASE_MIGRATION_FAILED",
+  DATABASE_SEEDING_ERROR = "DATABASE_SEEDING_ERROR",
+  DATABASE_DUPLICATE_ENTRY = "DATABASE_DUPLICATE_ENTRY",
+  DATABASE_FOREIGN_KEY_CONSTRAINT_FAILED = "DATABASE_FOREIGN_KEY_CONSTRAINT_FAILED",
+  DATABASE_TRANSACTION_TIMEOUT = "DATABASE_TRANSACTION_TIMEOUT",
+  DATABASE_INDEXING_FAILED = "DATABASE_INDEXING_FAILED",
+
+  // Redis Events
+  REDIS_CONNECTED = "REDIS_CONNECTED",
+  REDIS_RECONNECTING = "REDIS_RECONNECTING",
+  REDIS_READY_TO_USE = "REDIS_READY_TO_USE",
+  REDIS_DISCONNECTED = "REDIS_DISCONNECTED",
+  REDIS_ERROR = "REDIS_ERROR",
+  REDIS_CACHE_HIT = "REDIS_CACHE_HIT",
+  REDIS_CACHE_MISS = "REDIS_CACHE_MISS",
+  REDIS_KEY_EXPIRED = "REDIS_KEY_EXPIRED",
+
+  // Authentication
+  AUTH_LOGIN_SUCCESS = "AUTH_LOGIN_SUCCESS",
+  AUTH_LOGIN_FAILURE = "AUTH_LOGIN_FAILURE",
+  AUTH_LOGOUT_SUCCESS = "AUTH_LOGOUT_SUCCESS",
+  AUTH_TOKEN_INVALID = "AUTH_TOKEN_INVALID",
+  AUTH_TOKEN_EXPIRED = "AUTH_TOKEN_EXPIRED",
+  AUTH_TOKEN_REFRESHED = "AUTH_TOKEN_REFRESHED",
+  AUTH_ACCOUNT_LOCKED = "AUTH_ACCOUNT_LOCKED",
+  AUTH_PASSWORD_RESET_REQUESTED = "AUTH_PASSWORD_RESET_REQUESTED",
+  AUTH_PASSWORD_RESET_SUCCESS = "AUTH_PASSWORD_RESET_SUCCESS",
+
+  // API Request Handling
+  API_REQUEST_RECEIVED = "API_REQUEST_RECEIVED",
+  API_REQUEST_VALIDATION_FAILED = "API_REQUEST_VALIDATION_FAILED",
+  API_RESPONSE_SUCCESS = "API_RESPONSE_SUCCESS",
+  API_RESPONSE_ERROR = "API_RESPONSE_ERROR",
+  API_RATE_LIMIT_EXCEEDED = "API_RATE_LIMIT_EXCEEDED",
+  API_REQUEST_TIMEOUT = "API_REQUEST_TIMEOUT",
+  API_REQUEST_CANCELLED = "API_REQUEST_CANCELLED",
+
+  // Background Jobs
+  QUEUE_STARTED = "QUEUE_STARTED",
+  QUEUE_FAILED_TO_START = "QUEUE_FAILED_TO_START",
+  QUEUE_CLOSED = "QUEUE_CLOSED",
+  QUEUE_ERROR = "QUEUE_ERROR",
+
+  JOB_QUEUED = "JOB_QUEUED",
+  JOB_QUEUED_FAILED = "JOB_QUEUED_FAILED",
+
+  JOB_PROCESSING_STARTED = "JOB_PROCESSING_STARTED",
+  JOB_PROCESSING_FAILED = "JOB_PROCESSING_FAILED",
+  JOB_PROCESSING_ERROR = "JOB_PROCESSING_ERROR",
+  JOB_PROCESSING_COMPLETED = "JOB_PROCESSING_COMPLETED",
+
+  JOB_WORKER_STARTED = "JOB_WORKER_STARTED",
+  JOB_WORKER_FAILED = "JOB_WORKER_FAILED",
+  JOB_WORKER_ALREADY_RUNNING = "JOB_WORKER_ALREADY_RUNNING",
+  JOB_WORKER_NOT_RUNNING = "JOB_WORKER_NOT_RUNNING",
+  JOB_WORKER_DISCONNECTING = "JOB_WORKER_DISCONNECTING",
+  JOB_WORKER_ERROR = "JOB_WORKER_ERROR",
+  JOB_WORKER_SHUTDOWN = "JOB_WORKER_SHUTDOWN",
+
+  // Email & Notification Errors
+  EMAIL_SEND_FAILED = "EMAIL_SEND_FAILED",
+  EMAIL_INVALID_RECIPIENT = "EMAIL_INVALID_RECIPIENT",
+  EMAIL_SMTP_ERROR = "EMAIL_SMTP_ERROR",
+  EMAIL_ATTACHMENT_ERROR = "EMAIL_ATTACHMENT_ERROR",
+  NOTIFICATION_SEND_FAILED = "NOTIFICATION_SEND_FAILED",
+  PUSH_NOTIFICATION_SERVICE_DOWN = "PUSH_NOTIFICATION_SERVICE_DOWN",
+
+  // Errors
+  CONTROLLER_ERROR = "CONTROLLER_ERROR",
+  EMAIL_ERROR = "EMAIL_ERROR",
+
+  // Third-Party API Events
+  EXTERNAL_API_REQUEST = "EXTERNAL_API_REQUEST",
+  EXTERNAL_API_SUCCESS = "EXTERNAL_API_SUCCESS",
+  EXTERNAL_API_FAILURE = "EXTERNAL_API_FAILURE",
+  EXTERNAL_API_RATE_LIMIT_EXCEEDED = "EXTERNAL_API_RATE_LIMIT_EXCEEDED",
+  EXTERNAL_API_TIMEOUT = "EXTERNAL_API_TIMEOUT",
+  EXTERNAL_API_RETRY = "EXTERNAL_API_RETRY",
+}

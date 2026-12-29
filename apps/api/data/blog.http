@@ -1,0 +1,6 @@
+
+GET http://localhost:4101/api/v1/blog/recent
+
+###
+
+GET http://localhost:4101/api/v1/blog?limit=5

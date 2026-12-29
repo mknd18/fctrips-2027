@@ -1,0 +1,24 @@
+# REST Client asks for the password when you send a request. It is never saved.
+
+### Login
+POST http://localhost:4101/api/v1/login
+Content-Type: application/json
+
+{
+    "email": "mk.nd18@gmail.com",
+    "password": "{{password}}"
+}
+
+### Register
+# @prompt password
+POST http://localhost:4101/api/v1/register
+Content-Type: application/json
+
+{
+    "fullname": "Mukesh Kumar",
+    "email": "mk.nd18@gmail.com",
+    "phone": "917838292827",
+    "password": "{{password}}",
+    "consent": true
+    // "role": "admin"
+}

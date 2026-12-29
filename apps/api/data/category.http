@@ -1,0 +1,14 @@
+### Create new category
+POST http://localhost:4101/api/v1/category
+Content-Type: application/json
+
+{
+  "name": "Tradefair",
+  "title": "Welcome to the Tradefair Blog",
+  "description": "Explore top international trade fairs, industry insights, and business opportunities to grow your brand globally.",
+  "type": "post",
+  "featuredImage": "/images/category/tradefair-category.jpg",
+  "seoTitle": "Welcome to the Tradefair Blog",
+  "seoDescription": "Discover global trade opportunities, market insights, and top industry events."
+}
+
