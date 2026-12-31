@@ -1,0 +1,9 @@
+{
+  "sign-china-dpes-guangzhou": "6b334b2bc835c2732e419fc8",
+  "appp-expo": "6b334b2bc835c2732e419fd3",
+  "cac-china": "6b334b2bc835c2732e419fda",
+  "chinaplas": "6b334b2bc835c2732e419fdb",
+  "canton-fair": "6b334b2bc835c2732e419fdc",
+  "china-glass": "6b334b2bc835c2732e419fe4",
+  "rubber-tech-china": "6b334b2bc835c2732e419fe5"
+}
